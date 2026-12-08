@@ -1,31 +1,61 @@
 {
-  "generated_at": "2026-12-07T06:53:35.780531+00:00",
+  "generated_at": "2026-12-08T10:13:11.193155+00:00",
   "mode": "daily",
   "window_hours": 24,
   "stacks": {
     "Singapore": [
       {
-        "title": "Singapore retail sales grow 1.5% in October, unchanged from September",
-        "link": "https://www.businesstimes.com.sg/singapore/economy-policy/singapore-retail-sales-grow-1-5-october-unchanged-september",
-        "snippet": "Higher petrol prices lift fuel station sales, offsetting weakness at department stores",
-        "source_domain": "businesstimes.com.sg",
-        "outlet_name": "The Business Times \u2014 Singapore",
-        "published_utc": "2026-12-07T05:00:14+00:00",
+        "title": "Batam drawing up roadmap to manage data centre growth amid water, power concerns",
+        "link": "https://www.channelnewsasia.com/asia/batam-data-centres-protests-water-power-supply-6627176",
+        "snippet": "Authorities are assessing Batam's water and electricity capacity as residents complain of water shortages and environmental groups warn that rapid data centre growth could strain the island's resources.",
+        "source_domain": "channelnewsasia.com",
+        "outlet_name": "CNA \u2014 Singapore",
+        "published_utc": "2026-12-08T10:07:00+00:00",
         "stack": "Singapore",
         "stack_tag": "SG",
-        "score": 35.2,
+        "score": 36.0,
+        "corroboration_count": 1,
+        "corroborating_outlets": [
+          "CNA \u2014 Singapore"
+        ]
+      },
+      {
+        "title": "Singapore stocks end almost flat amid mixed regional showing",
+        "link": "https://www.businesstimes.com.sg/companies-markets/singapore-stocks-end-almost-flat-amid-mixed-regional-showing",
+        "snippet": "Local banks all end lower again with DBS dropping 0.5%, OCBC falling 0.1% and UOB decreasing 0.8%",
+        "source_domain": "businesstimes.com.sg",
+        "outlet_name": "The Business Times \u2014 Singapore",
+        "published_utc": "2026-12-08T10:09:41+00:00",
+        "stack": "Singapore",
+        "stack_tag": "SG",
+        "score": 36.0,
         "corroboration_count": 1,
         "corroborating_outlets": [
           "The Business Times \u2014 Singapore"
         ]
       },
       {
-        "title": "Japan, US will coordinate closely on recent yen falls, PM Takaichi says",
-        "link": "https://www.channelnewsasia.com/business/japan-us-will-coordinate-closely-recent-yen-falls-pm-takaichi-says-6609791",
+        "title": "What news topic captured your attention this year? Find out in ST Rewind, a recap made just for you",
+        "link": "https://www.straitstimes.com/singapore/what-news-topic-captured-your-attention-this-year-find-out-in-st-rewind-a-recap-made-just-for-you",
+        "snippet": "Readers in Singapore and worldwide spent nearly five million hours with stories on the ST app and website.",
+        "source_domain": "straitstimes.com",
+        "outlet_name": "The Straits Times \u2014 Singapore",
+        "published_utc": "2026-12-08T09:00:00+00:00",
+        "stack": "Singapore",
+        "stack_tag": "SG",
+        "score": 35.5,
+        "corroboration_count": 1,
+        "corroborating_outlets": [
+          "The Straits Times \u2014 Singapore"
+        ]
+      },
+      {
+        "title": "South Korea's Hyundai Card says data breach affects about 800,000 merchants",
+        "link": "https://www.channelnewsasia.com/business/south-koreas-hyundai-card-says-data-breach-affects-about-800000-merchants-6635556",
         "snippet": "",
         "source_domain": "channelnewsasia.com",
         "outlet_name": "CNA \u2014 Singapore",
-        "published_utc": "2026-12-07T06:28:33+00:00",
+        "published_utc": "2026-12-08T09:43:40+00:00",
         "stack": "Singapore",
         "stack_tag": "SG",
         "score": 34.8,
@@ -33,97 +63,64 @@
         "corroborating_outlets": [
           "CNA \u2014 Singapore"
         ]
-      },
-      {
-        "title": "Body of 35-year-old man found more than a day after he goes missing in Punggol Waterway canal",
-        "link": "https://www.straitstimes.com/singapore/body-of-man-who-went-missing-after-swimming-in-canal-along-punggol-waterway-found",
-        "snippet": "The man had ignored police officers\u2019 instructions to come out and later submerged himself in the water.",
-        "source_domain": "straitstimes.com",
-        "outlet_name": "The Straits Times \u2014 Singapore",
-        "published_utc": "2026-12-07T02:46:05+00:00",
-        "stack": "Singapore",
-        "stack_tag": "SG",
-        "score": 33.3,
-        "corroboration_count": 1,
-        "corroborating_outlets": [
-          "The Straits Times \u2014 Singapore"
-        ]
-      },
-      {
-        "title": "Owners of 8,000 eligible vehicles urged to install OBUs ahead of Singapore\u2019s move to ERP 2",
-        "link": "https://www.straitstimes.com/singapore/owners-of-8000-eligible-vehicles-urged-to-install-obus-ahead-of-spores-move-to-erp-2",
-        "snippet": "As at Dec 1, 99% of eligible Singapore-registered vehicles have an OBU fitted.",
-        "source_domain": "straitstimes.com",
-        "outlet_name": "The Straits Times \u2014 Singapore",
-        "published_utc": "2026-12-07T02:15:00+00:00",
-        "stack": "Singapore",
-        "stack_tag": "SG",
-        "score": 32.1,
-        "corroboration_count": 1,
-        "corroborating_outlets": [
-          "The Straits Times \u2014 Singapore"
-        ]
       }
     ],
     "United States": [
       {
-        "title": "New 23-hour-a-day Wall Street trading kicks off in Asia",
-        "link": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
-        "snippet": "Investors in key Asian financial hubs can now more easily trade US shares during their own working day.",
-        "source_domain": "bbc.co.uk",
-        "outlet_name": "BBC \u2014 World",
-        "published_utc": "2026-12-07T04:25:00+00:00",
+        "title": "We Found the Best Grocery Store Maple Syrup",
+        "link": "https://www.nytimes.com/2026/12/08/us/we-found-the-best-grocery-store-maple-syrup.html",
+        "snippet": "Our expert shares how it\u2019s made, what to look for on a label, and which ones he recommends.",
+        "source_domain": "nytimes.com",
+        "outlet_name": "The New York Times \u2014 U.S.",
+        "published_utc": "2026-12-08T10:03:46+00:00",
         "stack": "United States",
         "stack_tag": "US",
-        "score": 54.0,
-        "corroboration_count": 2,
+        "score": 42.9,
+        "corroboration_count": 1,
         "corroborating_outlets": [
-          "BBC \u2014 World",
-          "CNA \u2014 Singapore"
-        ]
-      },
-      {
-        "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
-        "link": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
-        "snippet": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\".",
-        "source_domain": "bbc.co.uk",
-        "outlet_name": "BBC \u2014 World",
-        "published_utc": "2026-12-06T18:02:44+00:00",
-        "stack": "United States",
-        "stack_tag": "US",
-        "score": 44.6,
-        "corroboration_count": 2,
-        "corroborating_outlets": [
-          "BBC \u2014 World",
           "The New York Times \u2014 U.S."
         ]
       },
       {
-        "title": "Chuck Schumer, Senate Democratic Leader, Won\u2019t Seek Re-Election in 2028, Ending a Nearly Half-Century Run",
-        "link": "https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retiring-2028.html",
-        "snippet": "The New York Democrat refused to commit to leaving until he had secured the post of majority leader for the next Congress, saying he wanted to retire on his own terms.",
+        "title": "San Antonio ICE Shooting Tests Texas Democrats on Immigration",
+        "link": "https://www.nytimes.com/2026/12/08/us/san-antonio-ice-shooting-texas-democrats.html",
+        "snippet": "The shooting in San Antonio last week prompted outcry from Democrats and renewed attention to the limits of their ability to make immediate change.",
         "source_domain": "nytimes.com",
         "outlet_name": "The New York Times \u2014 U.S.",
-        "published_utc": "2026-12-06T20:34:44+00:00",
+        "published_utc": "2026-12-08T10:03:42+00:00",
         "stack": "United States",
         "stack_tag": "US",
-        "score": 43.7,
-        "corroboration_count": 2,
+        "score": 41.9,
+        "corroboration_count": 1,
         "corroborating_outlets": [
-          "BBC \u2014 World",
           "The New York Times \u2014 U.S."
         ]
       },
       {
-        "title": "For American Jews, Chuck Schumer Leaves a Proud and Complex Legacy",
-        "link": "https://www.nytimes.com/2026/12/06/us/chuck-schumer-american-jewish-legacy.html",
-        "snippet": "Senator Chuck Schumer, who said he will not seek re-election in 2028, was the first Jewish leader of the Senate. Other Jews, some of whom disagree with him on Israel, are now influential in the Senate and beyond.",
-        "source_domain": "nytimes.com",
-        "outlet_name": "The New York Times \u2014 U.S.",
-        "published_utc": "2026-12-07T04:03:23+00:00",
+        "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+        "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+        "snippet": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
+        "source_domain": "bbc.co.uk",
+        "outlet_name": "BBC \u2014 World",
+        "published_utc": "2026-12-08T08:04:14+00:00",
         "stack": "United States",
         "stack_tag": "US",
-        "score": 41.8,
+        "score": 41.1,
+        "corroboration_count": 1,
+        "corroborating_outlets": [
+          "BBC \u2014 World"
+        ]
+      },
+      {
+        "title": "Supreme Court to Hear Challenge to Arizona Voter Registration Laws",
+        "link": "https://www.nytimes.com/2026/12/08/us/politics/supreme-court-arizona-voter-registration.html",
+        "snippet": "The justices will consider whether federal law prohibits state voter I.D. rules and efforts to purge its voter rolls in the weeks before an election.",
+        "source_domain": "nytimes.com",
+        "outlet_name": "The New York Times \u2014 U.S.",
+        "published_utc": "2026-12-08T10:03:35+00:00",
+        "stack": "United States",
+        "stack_tag": "US",
+        "score": 40.9,
         "corroboration_count": 1,
         "corroborating_outlets": [
           "The New York Times \u2014 U.S."
@@ -132,60 +129,60 @@
     ],
     "Southeast Asia (SEA)": [
       {
-        "title": "Search for missing MH370 plane resumes, families say, as they 'remain hopeful'",
-        "link": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
-        "snippet": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.",
-        "source_domain": "bbc.co.uk",
-        "outlet_name": "BBC \u2014 World",
-        "published_utc": "2026-12-07T01:35:32+00:00",
+        "title": "In Indonesia, Criticizing the Government Is Getting Dangerous",
+        "link": "https://www.nytimes.com/2026/12/08/world/asia/indonesia-dissent-protests.html",
+        "snippet": "In the world\u2019s third-largest democracy, the consequences of criticizing the government of President Prabowo Subianto are becoming increasingly severe.",
+        "source_domain": "nytimes.com",
+        "outlet_name": "The New York Times \u2014 World",
+        "published_utc": "2026-12-08T10:02:32+00:00",
         "stack": "Southeast Asia (SEA)",
         "stack_tag": "SEA",
-        "score": 35.8,
+        "score": 42.9,
         "corroboration_count": 1,
         "corroborating_outlets": [
-          "BBC \u2014 World"
+          "The New York Times \u2014 World"
         ]
       },
       {
-        "title": "Discounted domestic air fares for New Year",
-        "link": "https://www.bangkokpost.com/thailand/general/3367965/discounted-domestic-air-fares-for-new-year",
-        "snippet": "Airlines are offering discounted air tickets out of Bangkok to 12 domestic destinations for revellers during the yearend holidays.",
+        "title": "PM Anutin, deputies accused of shady duty-free deal",
+        "link": "https://www.bangkokpost.com/thailand/politics/3368539/pm-anutin-deputies-accused-of-shady-dutyfree-deal",
+        "snippet": "People\u2019s Party deputy leader Sirikanya Tansakun on Tuesday grillled Prime Minister Anutin Charnvirakul and three deputy prime ministers over changes to duty-free concession contracts that allegedly benefit major...",
         "source_domain": "bangkokpost.com",
         "outlet_name": "Bangkok Post \u2014 Top Stories",
-        "published_utc": "2026-12-07T05:26:00+00:00",
+        "published_utc": "2026-12-08T06:02:00+00:00",
         "stack": "Southeast Asia (SEA)",
         "stack_tag": "SEA",
-        "score": 35.4,
+        "score": 38.3,
         "corroboration_count": 1,
         "corroborating_outlets": [
           "Bangkok Post \u2014 Top Stories"
         ]
       },
       {
-        "title": "Censure debate underway, targets only PM, Bhumjaithai ministers",
-        "link": "https://www.bangkokpost.com/thailand/politics/3367956/censure-debate-underway-targets-only-pm-bhumjaithai-ministers",
-        "snippet": "Opposition leader Nathaphong Ruengpanyawut on Monday morning launched a five-day censure debate which targets only Prime Minister Anutin Charnvirakul and 17 of his Bhumjaithai Party cabinet ministers.",
+        "title": "Thai, Malaysian leaders hold private security talks",
+        "link": "https://www.bangkokpost.com/thailand/general/3368599/thai-malaysian-leaders-hold-private-security-talks",
+        "snippet": "Prime Minister Anutin Charivirakul and Malaysian Premier Anwar Ibrahim discussed security issues in private on Tuesday, followed by pledges to foster cooperation between the two neighbours.",
         "source_domain": "bangkokpost.com",
         "outlet_name": "Bangkok Post \u2014 Top Stories",
-        "published_utc": "2026-12-07T04:43:00+00:00",
+        "published_utc": "2026-12-08T09:11:00+00:00",
         "stack": "Southeast Asia (SEA)",
         "stack_tag": "SEA",
-        "score": 34.1,
+        "score": 35.6,
         "corroboration_count": 1,
         "corroborating_outlets": [
           "Bangkok Post \u2014 Top Stories"
         ]
       },
       {
-        "title": "Indonesia says evacuating hundreds from riot-hit Papuan cities",
-        "link": "https://www.channelnewsasia.com/asia/indonesia-evacuating-hundreds-riots-papua-6609531",
-        "snippet": "More than 11,000 people have been displaced by the unrest, which erupted after a deadly attack on a university residence for Papuan students in Sulawesi.",
+        "title": "World Bank cuts Myanmar growth outlook on Iran war, El Nino",
+        "link": "https://www.channelnewsasia.com/asia/world-bank-cuts-myanmar-iranar-el-nino-6633176",
+        "snippet": "",
         "source_domain": "channelnewsasia.com",
         "outlet_name": "CNA \u2014 Singapore",
-        "published_utc": "2026-12-07T06:02:00+00:00",
+        "published_utc": "2026-12-08T07:41:55+00:00",
         "stack": "Southeast Asia (SEA)",
         "stack_tag": "SEA",
-        "score": 33.6,
+        "score": 30.9,
         "corroboration_count": 1,
         "corroborating_outlets": [
           "CNA \u2014 Singapore"
@@ -194,313 +191,314 @@
     ],
     "World Affairs": [
       {
-        "title": "Eisenkot says he is ready to form Israeli government",
-        "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
-        "snippet": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.",
+        "title": "Nasa publishes first images of the Universe from new space telescope",
+        "link": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss",
+        "snippet": "Take a look at the first photos captured by Nasa's super-powerful Nancy Grace Roman telescope of our Universe.",
         "source_domain": "bbc.co.uk",
         "outlet_name": "BBC \u2014 World",
-        "published_utc": "2026-12-07T01:32:32+00:00",
+        "published_utc": "2026-12-07T21:42:06+00:00",
         "stack": "World Affairs",
         "stack_tag": "WORLD",
-        "score": 55.8,
+        "score": 46.8,
         "corroboration_count": 2,
         "corroborating_outlets": [
           "BBC \u2014 World",
-          "The New York Times \u2014 World"
+          "Wired"
         ]
       },
       {
-        "title": "Gadi Eisenkot Says He Is Ready to Form New Government in Israel",
-        "link": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html",
-        "snippet": "The opposition leader could replace Prime Minister Benjamin Netanyahu within days if he can keep a fragile coalition together for a parliamentary vote.",
-        "source_domain": "nytimes.com",
-        "outlet_name": "The New York Times \u2014 World",
-        "published_utc": "2026-12-06T23:34:57+00:00",
-        "stack": "World Affairs",
-        "stack_tag": "WORLD",
-        "score": 55.0,
-        "corroboration_count": 2,
-        "corroborating_outlets": [
-          "BBC \u2014 World",
-          "The New York Times \u2014 World"
-        ]
-      },
-      {
-        "title": "Gambia\u2019s President, Adama Barrow, Wins Third Term Despite Pledge",
-        "link": "https://www.nytimes.com/2026/12/06/world/africa/gambia-adama-barrow-election.html",
-        "snippet": "Adama Barrow, the leader of Gambia, once said he would be a transitional leader of his tiny West African nation.",
-        "source_domain": "nytimes.com",
-        "outlet_name": "The New York Times \u2014 World",
-        "published_utc": "2026-12-06T21:15:58+00:00",
-        "stack": "World Affairs",
-        "stack_tag": "WORLD",
-        "score": 42.0,
-        "corroboration_count": 1,
-        "corroborating_outlets": [
-          "The New York Times \u2014 World"
-        ]
-      },
-      {
-        "title": "New Yorkers march to honour immigrant chef killed in subway attack",
-        "link": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
-        "snippet": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
+        "title": "German far-right AfD close to power as eastern state MPs hold pivotal vote",
+        "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+        "snippet": "Opponents are scrambling to stop the AfD from forming its first regional government in Saxony-Anhalt.",
         "source_domain": "bbc.co.uk",
         "outlet_name": "BBC \u2014 World",
-        "published_utc": "2026-12-06T16:45:33+00:00",
+        "published_utc": "2026-12-08T10:06:54+00:00",
         "stack": "World Affairs",
         "stack_tag": "WORLD",
-        "score": 40.1,
+        "score": 44.0,
         "corroboration_count": 1,
         "corroborating_outlets": [
           "BBC \u2014 World"
+        ]
+      },
+      {
+        "title": "Live Updates: Far-Right Party Falls Short in First Bid to Run Part of Germany",
+        "link": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right",
+        "snippet": "Lawmakers from mainstream parties in the eastern state of Saxony-Anhalt blocked the appointment of a premier from the Alternative for Germany party, or AfD. Another vote is expected and could still reverse that result.",
+        "source_domain": "nytimes.com",
+        "outlet_name": "The New York Times \u2014 World",
+        "published_utc": "2026-12-08T10:09:25+00:00",
+        "stack": "World Affairs",
+        "stack_tag": "WORLD",
+        "score": 44.0,
+        "corroboration_count": 1,
+        "corroborating_outlets": [
+          "The New York Times \u2014 World"
+        ]
+      },
+      {
+        "title": "Can Pakistan Deliver on Its Pledge to Protect a Crucial Industry?",
+        "link": "https://www.nytimes.com/2026/12/08/world/asia/pakistan-attack-reko-diq-mine.html",
+        "snippet": "A brutal attack on the Reko Diq copper and gold mining project could undermine Pakistan\u2019s efforts to attract foreign investments from the United States and others.",
+        "source_domain": "nytimes.com",
+        "outlet_name": "The New York Times \u2014 World",
+        "published_utc": "2026-12-08T10:00:36+00:00",
+        "stack": "World Affairs",
+        "stack_tag": "WORLD",
+        "score": 41.9,
+        "corroboration_count": 1,
+        "corroborating_outlets": [
+          "The New York Times \u2014 World"
         ]
       }
     ],
     "Geopolitics": [
       {
-        "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
-        "link": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
-        "snippet": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
-        "source_domain": "bbc.co.uk",
-        "outlet_name": "BBC \u2014 World",
-        "published_utc": "2026-12-07T00:45:21+00:00",
-        "stack": "Geopolitics",
-        "stack_tag": "GEOPOLITICS",
-        "score": 39.4,
-        "corroboration_count": 1,
-        "corroborating_outlets": [
-          "BBC \u2014 World"
-        ]
-      },
-      {
-        "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
-        "link": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss",
-        "snippet": "The Director-General of the World Health Organization has said armed conflict is \"derailing\" the Ebola response in the outbreak's epicentre.",
-        "source_domain": "bbc.co.uk",
-        "outlet_name": "BBC \u2014 World",
-        "published_utc": "2026-12-06T14:08:35+00:00",
-        "stack": "Geopolitics",
-        "stack_tag": "GEOPOLITICS",
-        "score": 33.0,
-        "corroboration_count": 1,
-        "corroborating_outlets": [
-          "BBC \u2014 World"
-        ]
-      },
-      {
-        "title": "Chuck Schumer Announces Retirement After Recent Criticisms From Democrats",
-        "link": "https://www.nytimes.com/2026/12/06/us/politics/schumers-decision-democrats-criticism.html",
-        "snippet": "Senator Chuck Schumer\u2019s announcement of his retirement prompted praise on his leadership, but progressives had been critiquing his support for Israel and stance on health care policy.",
+        "title": "Navy Reports 14 Suicides and 124 Attempts on Carriers This Year",
+        "link": "https://www.nytimes.com/2026/12/07/us/politics/navy-suicides-aircraft-carriers.html",
+        "snippet": "The disclosure to a Democratic senator by the acting Navy secretary is the most detailed account of suicide deaths and attempts during the war with Iran.",
         "source_domain": "nytimes.com",
         "outlet_name": "The New York Times \u2014 U.S.",
-        "published_utc": "2026-12-06T19:58:06+00:00",
+        "published_utc": "2026-12-08T02:06:45+00:00",
         "stack": "Geopolitics",
         "stack_tag": "GEOPOLITICS",
-        "score": 31.4,
+        "score": 32.6,
         "corroboration_count": 1,
         "corroborating_outlets": [
           "The New York Times \u2014 U.S."
         ]
       },
       {
-        "title": "Will more budget airlines go bankrupt and ticket prices go up?",
-        "link": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
-        "snippet": "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the Middle East conflict.",
-        "source_domain": "bbc.co.uk",
-        "outlet_name": "BBC \u2014 World",
-        "published_utc": "2026-12-07T00:05:38+00:00",
+        "title": "Israel\u2019s Eisenkot Is Close to Forming a Coalition Government",
+        "link": "https://foreignpolicy.com/2026/12/07/israel-eisenkot-coalition-government-yashar-netanyahu-arabs-ultra-orthodox/",
+        "snippet": "But even one defection could stop the opposition leader from unseating Netanyahu.",
+        "source_domain": "foreignpolicy.com",
+        "outlet_name": "Foreign Policy",
+        "published_utc": "2026-12-07T21:42:47+00:00",
         "stack": "Geopolitics",
         "stack_tag": "GEOPOLITICS",
-        "score": 31.2,
+        "score": 30.8,
         "corroboration_count": 1,
         "corroborating_outlets": [
-          "BBC \u2014 World"
+          "Foreign Policy"
+        ]
+      },
+      {
+        "title": "Lana Nusseibeh Should Not Lead the U.N.",
+        "link": "https://foreignpolicy.com/2026/12/07/nusseibeh-should-not-lead-un-secretary-general-race-uae-sudan/",
+        "snippet": "The diplomat has been the principal apologist for the UAE\u2019s role in atrocities in Sudan.",
+        "source_domain": "foreignpolicy.com",
+        "outlet_name": "Foreign Policy",
+        "published_utc": "2026-12-07T20:24:57+00:00",
+        "stack": "Geopolitics",
+        "stack_tag": "GEOPOLITICS",
+        "score": 29.2,
+        "corroboration_count": 1,
+        "corroborating_outlets": [
+          "Foreign Policy"
+        ]
+      },
+      {
+        "title": "Torture Ruling in Sept. 11 Case Is Overturned",
+        "link": "https://www.nytimes.com/2026/12/07/us/politics/sept-11-torture-ruling-overturned.html",
+        "snippet": "A military appeals court decision reversed a lower court and found that Ammar al-Baluchi voluntarily confessed to his role in the attacks, reinstating critical government evidence.",
+        "source_domain": "nytimes.com",
+        "outlet_name": "The New York Times \u2014 U.S.",
+        "published_utc": "2026-12-07T21:11:01+00:00",
+        "stack": "Geopolitics",
+        "stack_tag": "GEOPOLITICS",
+        "score": 28.6,
+        "corroboration_count": 1,
+        "corroborating_outlets": [
+          "The New York Times \u2014 U.S."
         ]
       }
     ],
     "Healthcare & Biotech": [
       {
-        "title": "Ebola relief supply workers killed in Congo armed attack, WHO chief says",
-        "link": "https://www.statnews.com/2026/12/06/ebola-congo-relief-supply-workers-killed-armed-attack/?utm_campaign=rss",
-        "snippet": "Two men transporting Ebola response supplies were killed in an armed attack in Congo, the WHO director-general said Sunday.",
-        "source_domain": "statnews.com",
-        "outlet_name": "STAT News",
-        "published_utc": "2026-12-06T18:46:57+00:00",
+        "title": "Kenya court declares $2.5bn US health deal unconstitutional",
+        "link": "https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko?at_medium=RSS&at_campaign=rss",
+        "snippet": "The court found the Kenyan government in breach of public participation and data protection rules.",
+        "source_domain": "bbc.co.uk",
+        "outlet_name": "BBC \u2014 World",
+        "published_utc": "2026-12-08T09:21:13+00:00",
         "stack": "Healthcare & Biotech",
         "stack_tag": "HEALTH",
-        "score": 37.0,
+        "score": 40.6,
         "corroboration_count": 1,
         "corroborating_outlets": [
-          "STAT News"
+          "BBC \u2014 World"
         ]
       },
       {
-        "title": "Millions of Embryos Sit Unused in Cryobanks. What Should Happen to Them?",
-        "link": "https://www.nytimes.com/2026/12/06/magazine/embryos-ivf-pregnancy-cryobanks.html",
-        "snippet": "Like many women, I faced a decision about what to do with my leftover embryos. It was much harder than I thought.",
+        "title": "New York Times Co. to Buy Letterboxd for $330 Million",
+        "link": "https://www.nytimes.com/2026/12/07/business/new-york-times-letterboxd-330-million.html",
+        "snippet": "The Times said the platform would remain free for the millions of movie lovers who use it to share film reviews and recommendations.",
         "source_domain": "nytimes.com",
-        "outlet_name": "The New York Times \u2014 Health",
-        "published_utc": "2026-12-06T12:24:59+00:00",
+        "outlet_name": "The New York Times \u2014 Business",
+        "published_utc": "2026-12-07T14:26:45+00:00",
         "stack": "Healthcare & Biotech",
         "stack_tag": "HEALTH",
-        "score": 35.3,
+        "score": 39.8,
+        "corroboration_count": 2,
+        "corroborating_outlets": [
+          "TechCrunch",
+          "The New York Times \u2014 Business"
+        ]
+      },
+      {
+        "title": "Euphoria and Trauma: Another Busy Night at the Psychedelics Hotline",
+        "link": "https://www.nytimes.com/2026/12/07/science/psychedelic-drugs-hotline-fireside.html",
+        "snippet": "Volunteers at the Fireside Project field hundreds of calls and texts monthly from Americans taking psychedelic drugs, trying to ensure bad trips don\u2019t become mental scars.",
+        "source_domain": "nytimes.com",
+        "outlet_name": "The New York Times \u2014 Health",
+        "published_utc": "2026-12-07T22:35:21+00:00",
+        "stack": "Healthcare & Biotech",
+        "stack_tag": "HEALTH",
+        "score": 39.2,
         "corroboration_count": 1,
         "corroborating_outlets": [
           "The New York Times \u2014 Health"
         ]
       },
       {
-        "title": "Ceiling fans to luxury goods: 35,000 travellers fined $8.3m for evading taxes when entering S\u2019pore",
-        "link": "https://www.straitstimes.com/singapore/nearly-35000-travellers-fined-8-3-million-for-evading-taxes-at-spore-checkpoints",
-        "snippet": "They include a woman who did not declare luxury items and claimed these were gifts from friends.",
-        "source_domain": "straitstimes.com",
-        "outlet_name": "The Straits Times \u2014 Singapore",
-        "published_utc": "2026-12-07T04:05:00+00:00",
-        "stack": "Healthcare & Biotech",
-        "stack_tag": "HEALTH",
-        "score": 34.8,
-        "corroboration_count": 1,
-        "corroborating_outlets": [
-          "The Straits Times \u2014 Singapore"
-        ]
-      },
-      {
-        "title": "The Americans Who Believe They\u2019ll Find a Better Life in Russia",
-        "link": "https://www.nytimes.com/2026/12/07/world/europe/american-immigrants-russia.html",
-        "snippet": "Hundreds of disaffected Americans from across the political spectrum have moved to President Vladimir V. Putin\u2019s Russia, boosting Kremlin propaganda.",
+        "title": "The Women Who Built Japan\u2019s Economy Now Struggle to Get By",
+        "link": "https://www.nytimes.com/2026/12/08/business/japan-women-pension-poverty.html",
+        "snippet": "Decades of low pay have left a generation of Japanese women with meager pensions. Rising prices are making their retirement even more precarious.",
         "source_domain": "nytimes.com",
-        "outlet_name": "The New York Times \u2014 World",
-        "published_utc": "2026-12-07T05:01:16+00:00",
+        "outlet_name": "The New York Times \u2014 Business",
+        "published_utc": "2026-12-08T05:00:16+00:00",
         "stack": "Healthcare & Biotech",
         "stack_tag": "HEALTH",
-        "score": 33.2,
+        "score": 37.8,
         "corroboration_count": 1,
         "corroborating_outlets": [
-          "The New York Times \u2014 World"
+          "The New York Times \u2014 Business"
         ]
       }
     ],
     "Technology & AI": [
       {
-        "title": "Micron\u2019s stock set to fall as Bernstein warns its memory-chip advantage could flip",
-        "link": "https://www.marketwatch.com/story/microns-stock-set-to-fall-as-bernstein-warns-its-memory-chip-advantage-could-flip-a26164b5?mod=mw_rss_topstories",
-        "snippet": "Micron\u2019s relatively high exposure to conventional dynamic random-access memory has worked in its favor. But soon it could become a disadvantage, according to an analyst.",
-        "source_domain": "marketwatch.com",
-        "outlet_name": "MarketWatch \u2014 Top Stories",
-        "published_utc": "2026-12-07T02:37:00+00:00",
-        "stack": "Technology & AI",
-        "stack_tag": "TECH",
-        "score": 40.2,
-        "corroboration_count": 1,
-        "corroborating_outlets": [
-          "MarketWatch \u2014 Top Stories"
-        ]
-      },
-      {
-        "title": "A.I. Toys Remain Easy to Buy Despite Efforts to Keep Them From Children",
-        "link": "https://www.nytimes.com/2026/12/06/technology/toys-ai-amazon-ebay.html",
-        "snippet": "Even as online marketplaces remove them from their digital shelves, the chatty plush toys that use artificial intelligence continue to circulate.",
-        "source_domain": "nytimes.com",
-        "outlet_name": "The New York Times \u2014 Business",
-        "published_utc": "2026-12-06T14:47:28+00:00",
-        "stack": "Technology & AI",
-        "stack_tag": "TECH",
-        "score": 37.3,
-        "corroboration_count": 1,
-        "corroborating_outlets": [
-          "The New York Times \u2014 Business"
-        ]
-      },
-      {
-        "title": "Taiwan reviews chip export controls after Nvidia scandal",
-        "link": "https://www.channelnewsasia.com/east-asia/taiwan-reviews-chip-export-controls-nvidia-scandal-6609616",
-        "snippet": "Taiwan is where Nvidia's industry-leading AI semiconductors are manufactured and assembled into servers destined for global data centres.",
-        "source_domain": "channelnewsasia.com",
-        "outlet_name": "CNA \u2014 Singapore",
-        "published_utc": "2026-12-07T06:46:14+00:00",
-        "stack": "Technology & AI",
-        "stack_tag": "TECH",
-        "score": 35.9,
-        "corroboration_count": 1,
-        "corroborating_outlets": [
-          "CNA \u2014 Singapore"
-        ]
-      },
-      {
-        "title": "Want a Pet but Don\u2019t Have the Space or Money? China Has a Rental App for That.",
-        "link": "https://www.nytimes.com/2026/12/07/world/asia/china-pet-rental-app.html",
-        "snippet": "Locked out of pet ownership by low incomes and small homes, young people are paying for the chance to walk a stranger\u2019s dog, cat-sit or even tend to a pony.",
-        "source_domain": "nytimes.com",
-        "outlet_name": "The New York Times \u2014 World",
-        "published_utc": "2026-12-07T05:04:36+00:00",
-        "stack": "Technology & AI",
-        "stack_tag": "TECH",
-        "score": 33.2,
-        "corroboration_count": 1,
-        "corroborating_outlets": [
-          "The New York Times \u2014 World"
-        ]
-      }
-    ],
-    "Business & Finance": [
-      {
-        "title": "'They hate you,' Zelensky warns UK about Russia",
-        "link": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
-        "snippet": "During a visit to the UK Ukraine's president says Russia will increase its hybrid attacks, especially on its financial markets.",
+        "title": "North Koreans told to use app to donate for warships",
+        "link": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss",
+        "snippet": "North Korea officially ended its tax system in 1974, but the government imposes fundraising contributions, reports say.",
         "source_domain": "bbc.co.uk",
         "outlet_name": "BBC \u2014 World",
-        "published_utc": "2026-12-07T05:49:18+00:00",
-        "stack": "Business & Finance",
-        "stack_tag": "FINANCE",
-        "score": 48.6,
+        "published_utc": "2026-12-08T04:19:33+00:00",
+        "stack": "Technology & AI",
+        "stack_tag": "TECH",
+        "score": 43.5,
         "corroboration_count": 1,
         "corroborating_outlets": [
           "BBC \u2014 World"
         ]
       },
       {
-        "title": "Breaking Ukraine\u2019s Will",
-        "link": "https://www.nytimes.com/2026/12/06/world/ukraine-russia-war-israel.html",
-        "snippet": "Once relatively safe, Kyiv and other big cities are being hammered as stalled Russian forces try to break civilian morale and shatter the country\u2019s economy.",
-        "source_domain": "nytimes.com",
-        "outlet_name": "The New York Times \u2014 World",
-        "published_utc": "2026-12-07T05:46:06+00:00",
-        "stack": "Business & Finance",
-        "stack_tag": "FINANCE",
-        "score": 39.5,
+        "title": "An Ex-Anthropic Researcher Wants to Fix AI\u2019s Broken Safety Testing",
+        "link": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
+        "snippet": "Denis Shilov thinks frontier labs are engaging in \u201csafety theater\u201d rather than proper security testing. He thinks his company White Circle offers an alternative.",
+        "source_domain": "wired.com",
+        "outlet_name": "Wired",
+        "published_utc": "2026-12-08T08:53:06+00:00",
+        "stack": "Technology & AI",
+        "stack_tag": "TECH",
+        "score": 35.4,
         "corroboration_count": 1,
         "corroborating_outlets": [
-          "The New York Times \u2014 World"
+          "Wired"
         ]
       },
       {
-        "title": "Warren Buffett found 3 \u2018magic beans\u2019 to grow your wealth. I find them invaluable.",
-        "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
-        "snippet": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
-        "source_domain": "marketwatch.com",
-        "outlet_name": "MarketWatch \u2014 Top Stories",
-        "published_utc": "2026-12-06T23:30:00+00:00",
-        "stack": "Business & Finance",
-        "stack_tag": "FINANCE",
-        "score": 37.9,
-        "corroboration_count": 1,
-        "corroborating_outlets": [
-          "MarketWatch \u2014 Top Stories"
-        ]
-      },
-      {
-        "title": "After Four Messy Years, Kohl\u2019s Finally Picks Up the Clutter",
-        "link": "https://www.nytimes.com/2026/12/06/business/kohls-holiday-shopping-chief-executive.html",
-        "snippet": "Michael Bender, the chief executive, has returned the department store to growth by tidying stores and getting back to basics.",
+        "title": "Meta Ends Confidentiality Agreements for Data Center Projects",
+        "link": "https://www.nytimes.com/2026/12/07/technology/meta-data-center-nda.html",
+        "snippet": "Meta is joining Amazon and Microsoft in abandoning the nondisclosure agreements, as the companies face a backlash over the A.I. computing sites.",
         "source_domain": "nytimes.com",
         "outlet_name": "The New York Times \u2014 Business",
-        "published_utc": "2026-12-06T20:30:16+00:00",
-        "stack": "Business & Finance",
-        "stack_tag": "FINANCE",
-        "score": 36.7,
+        "published_utc": "2026-12-08T01:06:58+00:00",
+        "stack": "Technology & AI",
+        "stack_tag": "TECH",
+        "score": 35.2,
         "corroboration_count": 1,
         "corroborating_outlets": [
           "The New York Times \u2014 Business"
+        ]
+      },
+      {
+        "title": "NASA\u2019s First Roman Space Telescope Images Usher in New Era of Astronomy",
+        "link": "https://www.wired.com/story/nasas-first-roman-space-telescope-images-new-era-astronomy/",
+        "snippet": "Some astronomers were brought to tears by the new images, which they say show how \u201cextraordinarily beautiful the universe really is.\u201d",
+        "source_domain": "wired.com",
+        "outlet_name": "Wired",
+        "published_utc": "2026-12-07T21:50:54+00:00",
+        "stack": "Technology & AI",
+        "stack_tag": "TECH",
+        "score": 34.8,
+        "corroboration_count": 2,
+        "corroborating_outlets": [
+          "BBC \u2014 World",
+          "Wired"
+        ]
+      }
+    ],
+    "Business & Finance": [
+      {
+        "title": "Kid\u2019s Meals Get an Adult Twist: Burgers, Fries and a Side of Merch",
+        "link": "https://www.nytimes.com/2026/12/08/business/fast-food-holiday-meal-boxes-home-alone-peanuts.html",
+        "snippet": "\u201cHome Alone\u201d socks. \u201cPeanuts\u201d and \u201cFrosty\u201d beanies. Several fast-food chains are offering holiday-themed meal boxes that have become popular with grown-ups.",
+        "source_domain": "nytimes.com",
+        "outlet_name": "The New York Times \u2014 Business",
+        "published_utc": "2026-12-08T10:02:41+00:00",
+        "stack": "Business & Finance",
+        "stack_tag": "FINANCE",
+        "score": 43.9,
+        "corroboration_count": 1,
+        "corroborating_outlets": [
+          "The New York Times \u2014 Business"
+        ]
+      },
+      {
+        "title": "Why China\u2019s Electric Cars Are So Popular in Europe",
+        "link": "https://www.nytimes.com/2026/12/08/business/leapmotor-stellantis-fiat-ev-china.html",
+        "snippet": "Italy tells the story: Fiat is 127 years old, but Leapmotor\u2019s tiny T03, which arrived about 27 months ago, has quickly become the country\u2019s best-selling electric vehicle.",
+        "source_domain": "nytimes.com",
+        "outlet_name": "The New York Times \u2014 Business",
+        "published_utc": "2026-12-08T10:01:45+00:00",
+        "stack": "Business & Finance",
+        "stack_tag": "FINANCE",
+        "score": 42.9,
+        "corroboration_count": 1,
+        "corroborating_outlets": [
+          "The New York Times \u2014 Business"
+        ]
+      },
+      {
+        "title": "The New York Times Sues SpaceX\u2019s A.I. Unit for Copyright Infringement",
+        "link": "https://www.nytimes.com/2026/12/08/business/media/spacex-ai-new-york-times.html",
+        "snippet": "The lawsuit is the latest legal challenge by The Times over the unauthorized use of its news articles to develop and deploy generative A.I.",
+        "source_domain": "nytimes.com",
+        "outlet_name": "The New York Times \u2014 Business",
+        "published_utc": "2026-12-08T06:32:20+00:00",
+        "stack": "Business & Finance",
+        "stack_tag": "FINANCE",
+        "score": 40.5,
+        "corroboration_count": 1,
+        "corroborating_outlets": [
+          "The New York Times \u2014 Business"
+        ]
+      },
+      {
+        "title": "The real reason \u2018Sister, Sister\u2019 star Tamera Mowry-Housley is building her dream farm in Napa Valley",
+        "link": "https://www.marketwatch.com/story/the-real-reason-sister-sister-star-tamera-mowry-housley-is-building-her-dream-farm-in-napa-valley-d6544d5f?mod=mw_rss_topstories",
+        "snippet": "\u201cSister, Sister\u201d star Tamera Mowry-Housley is in the midst of a major home project in Napa Valley, Calif., where she\u2019s building a farm for her family.",
+        "source_domain": "marketwatch.com",
+        "outlet_name": "MarketWatch \u2014 Top Stories",
+        "published_utc": "2026-12-08T10:04:00+00:00",
+        "stack": "Business & Finance",
+        "stack_tag": "FINANCE",
+        "score": 35.9,
+        "corroboration_count": 1,
+        "corroborating_outlets": [
+          "MarketWatch \u2014 Top Stories"
         ]
       }
     ]
