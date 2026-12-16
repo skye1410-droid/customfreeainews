@@ -1,66 +1,64 @@
 {
-  "generated_at": "2026-12-15T18:50:32.839483+00:00",
+  "generated_at": "2026-12-16T11:18:12.898862+00:00",
   "mode": "daily",
   "window_hours": 24,
   "stacks": {
     "Singapore": [
       {
-        "title": "Three injured in plane collision on JFK airport taxiway",
-        "link": "https://www.channelnewsasia.com/world/plane-collision-jfk-airport-faa-investigation-6718346",
-        "snippet": "Three people suffered minor injuries, while the FAA investigates the incident.",
+        "title": "Israeli PM Eisenkot vows crackdown as 'racist' anti-government protests turn violent",
+        "link": "https://www.channelnewsasia.com/world/israel-gadi-eisenkot-crackdown-anti-government-protests-6720241",
+        "snippet": "Four protesters had been arrested, three of them on suspicion of attacking officers and one on suspicion of attacking a civilian motorist, according to the police.",
         "source_domain": "channelnewsasia.com",
         "outlet_name": "CNA \u2014 Singapore",
-        "published_utc": "2026-12-15T17:05:06+00:00",
+        "published_utc": "2026-12-16T11:02:22+00:00",
         "stack": "Singapore",
         "stack_tag": "SG",
-        "score": 43.3,
-        "corroboration_count": 2,
-        "corroborating_outlets": [
-          "CNA \u2014 Singapore",
-          "The New York Times \u2014 Business"
-        ]
-      },
-      {
-        "title": "CPF Basic Healthcare Sum to rise to S$83,000 for those under 65 from Jan 1, 2027",
-        "link": "https://www.businesstimes.com.sg/singapore/cpf-basic-healthcare-sum-rise-s83000-those-under-65-jan-1-2027",
-        "snippet": "The sum is adjusted yearly for those below age 65 to keep pace with rising healthcare consumption",
-        "source_domain": "businesstimes.com.sg",
-        "outlet_name": "The Business Times \u2014 Singapore",
-        "published_utc": "2026-12-15T02:50:45+00:00",
-        "stack": "Singapore",
-        "stack_tag": "SG",
-        "score": 40.3,
-        "corroboration_count": 2,
-        "corroborating_outlets": [
-          "The Business Times \u2014 Singapore",
-          "The Straits Times \u2014 Singapore"
-        ]
-      },
-      {
-        "title": "Principal Financial restores systems after nearly two-week cyber disruption",
-        "link": "https://www.channelnewsasia.com/business/principal-financial-restores-systems-after-nearly-two-week-cyber-disruption-6718526",
-        "snippet": "",
-        "source_domain": "channelnewsasia.com",
-        "outlet_name": "CNA \u2014 Singapore",
-        "published_utc": "2026-12-15T18:30:10+00:00",
-        "stack": "Singapore",
-        "stack_tag": "SG",
-        "score": 34.9,
+        "score": 39.9,
         "corroboration_count": 1,
         "corroborating_outlets": [
           "CNA \u2014 Singapore"
         ]
       },
       {
-        "title": "LTA cracks down on errant cyclists in islandwide operations in November, 184 offences detected",
-        "link": "https://www.straitstimes.com/singapore/lta-cracks-down-on-errant-cyclists-in-islandwide-operations-in-november-184-offences-detected",
-        "snippet": "The efforts included joint operations along West Coast Crescent and West Coast Highway, as well as Sengkang and Punggol.",
-        "source_domain": "straitstimes.com",
-        "outlet_name": "The Straits Times \u2014 Singapore",
-        "published_utc": "2026-12-15T14:25:00+00:00",
+        "title": "UK regulator sets TV-style content rules for Netflix, Disney+ and other streamers",
+        "link": "https://www.channelnewsasia.com/business/uk-regulator-sets-tv-style-content-rules-netflix-disney-and-other-streamers-6720331",
+        "snippet": "",
+        "source_domain": "channelnewsasia.com",
+        "outlet_name": "CNA \u2014 Singapore",
+        "published_utc": "2026-12-16T11:11:26+00:00",
         "stack": "Singapore",
         "stack_tag": "SG",
-        "score": 34.2,
+        "score": 36.0,
+        "corroboration_count": 1,
+        "corroborating_outlets": [
+          "CNA \u2014 Singapore"
+        ]
+      },
+      {
+        "title": "Daily Debrief: What Happened Today (Dec 16, 2026)",
+        "link": "https://www.businesstimes.com.sg/singapore/daily-debrief-what-happened-today-dec-16-2026",
+        "snippet": "Stories you might have missed",
+        "source_domain": "businesstimes.com.sg",
+        "outlet_name": "The Business Times \u2014 Singapore",
+        "published_utc": "2026-12-16T10:45:00+00:00",
+        "stack": "Singapore",
+        "stack_tag": "SG",
+        "score": 35.8,
+        "corroboration_count": 1,
+        "corroborating_outlets": [
+          "The Business Times \u2014 Singapore"
+        ]
+      },
+      {
+        "title": "S\u2019pore, Canada to strengthen economic ties during PM Wong\u2019s visit to Ottawa",
+        "link": "https://www.straitstimes.com/singapore/politics/spore-canada-to-strengthen-economic-ties-during-pm-wong-visit-to-ottawa",
+        "snippet": "The visit is an opportunity for both countries to boost economic ties, said the Prime Minister\u2019s Office.",
+        "source_domain": "straitstimes.com",
+        "outlet_name": "The Straits Times \u2014 Singapore",
+        "published_utc": "2026-12-16T10:00:00+00:00",
+        "stack": "Singapore",
+        "stack_tag": "SG",
+        "score": 35.5,
         "corroboration_count": 1,
         "corroborating_outlets": [
           "The Straits Times \u2014 Singapore"
@@ -69,123 +67,124 @@
     ],
     "United States": [
       {
-        "title": "G20 Live Updates: Russia Defends War Against Ukraine on Final Day of Summit",
-        "link": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
-        "snippet": "Global leaders at the Group of 20 gathering have sharply criticized Russia, calling for it to end the fighting. President Trump is set to dine with China\u2019s leader, Xi Jinping, after the two-day event.",
-        "source_domain": "nytimes.com",
-        "outlet_name": "The New York Times \u2014 World",
-        "published_utc": "2026-12-15T18:50:12+00:00",
-        "stack": "United States",
-        "stack_tag": "US",
-        "score": 50.0,
-        "corroboration_count": 1,
-        "corroborating_outlets": [
-          "The New York Times \u2014 World"
-        ]
-      },
-      {
-        "title": "Trump talks up nuclear fusion\u2019s \u2018tremendous potential\u2019 a day after Trump Media shareholders OK fusion-company merger",
-        "link": "https://www.marketwatch.com/story/trump-talks-up-nuclear-fusions-tremendous-potential-a-day-after-trump-media-shareholders-ok-fusion-company-merger-0d5f6af8?mod=mw_rss_topstories",
-        "snippet": "In a discussion with the president, Energy Secretary Chris Wright said the fusion industry is \u201cgoing to be huge.\u201d",
-        "source_domain": "marketwatch.com",
-        "outlet_name": "MarketWatch \u2014 Top Stories",
-        "published_utc": "2026-12-15T17:52:00+00:00",
-        "stack": "United States",
-        "stack_tag": "US",
-        "score": 49.6,
-        "corroboration_count": 2,
-        "corroborating_outlets": [
-          "MarketWatch \u2014 Top Stories",
-          "The New York Times \u2014 Business"
-        ]
-      },
-      {
-        "title": "Cuban Agriculture Collapses as U.S. Sanctions Cripple Farms",
-        "link": "https://www.nytimes.com/2026/12/15/world/americas/cuba-agriculture-farming-us-sanctions.html",
-        "snippet": "More than half a century of central planning left Cuba\u2019s agriculture sector fragile. U.S. sanctions, and now an oil blockade, have collapsed food production to a wartime scale.",
-        "source_domain": "nytimes.com",
-        "outlet_name": "The New York Times \u2014 World",
-        "published_utc": "2026-12-15T16:29:07+00:00",
-        "stack": "United States",
-        "stack_tag": "US",
-        "score": 48.0,
-        "corroboration_count": 1,
-        "corroborating_outlets": [
-          "The New York Times \u2014 World"
-        ]
-      },
-      {
-        "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-        "link": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
-        "snippet": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami.",
+        "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+        "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+        "snippet": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.",
         "source_domain": "bbc.co.uk",
         "outlet_name": "BBC \u2014 World",
-        "published_utc": "2026-12-15T10:24:52+00:00",
+        "published_utc": "2026-12-16T10:02:36+00:00",
         "stack": "United States",
         "stack_tag": "US",
-        "score": 46.5,
+        "score": 49.5,
         "corroboration_count": 1,
         "corroborating_outlets": [
           "BBC \u2014 World"
+        ]
+      },
+      {
+        "title": "5 Takeaways From the G20 Summit",
+        "link": "https://www.nytimes.com/2026/12/15/us/politics/g20-summit-trump-takeaways.html",
+        "snippet": "President Trump held the Group of 20 gathering at his private golf club in Florida, where he insisted that America was the \u201cundisputed leader of the world.\u201d",
+        "source_domain": "nytimes.com",
+        "outlet_name": "The New York Times \u2014 U.S.",
+        "published_utc": "2026-12-16T02:13:49+00:00",
+        "stack": "United States",
+        "stack_tag": "US",
+        "score": 44.2,
+        "corroboration_count": 2,
+        "corroborating_outlets": [
+          "NPR \u2014 National",
+          "The New York Times \u2014 U.S."
+        ]
+      },
+      {
+        "title": "Diane Rehm, Former NPR Host, on Choosing Medically Assisted Death",
+        "link": "https://www.nytimes.com/2026/12/16/us/diane-rehm-npr-cancer-medically-assisted-death.html",
+        "snippet": "The former NPR talk-show host still does Pilates and goes to dinner parties, while she discusses her plan to use medical aid in dying.",
+        "source_domain": "nytimes.com",
+        "outlet_name": "The New York Times \u2014 U.S.",
+        "published_utc": "2026-12-16T10:06:48+00:00",
+        "stack": "United States",
+        "stack_tag": "US",
+        "score": 43.5,
+        "corroboration_count": 1,
+        "corroborating_outlets": [
+          "The New York Times \u2014 U.S."
+        ]
+      },
+      {
+        "title": "Trump Ends G20 Summit With Criticism of Zelensky and Dinner With Xi",
+        "link": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
+        "snippet": "President Trump blamed the Ukrainian president for the ongoing war against Russia and said he would discuss \u201cA.I. guidelines\u201d with the Chinese leader.",
+        "source_domain": "nytimes.com",
+        "outlet_name": "The New York Times \u2014 World",
+        "published_utc": "2026-12-16T09:07:54+00:00",
+        "stack": "United States",
+        "stack_tag": "US",
+        "score": 43.1,
+        "corroboration_count": 1,
+        "corroborating_outlets": [
+          "The New York Times \u2014 U.S.",
+          "The New York Times \u2014 World"
         ]
       }
     ],
     "Southeast Asia (SEA)": [
       {
-        "title": "Arnon and three others sentenced for lese-majeste",
-        "link": "https://www.bangkokpost.com/thailand/general/3372915/arnon-and-three-others-sentenced-for-lesemajeste",
-        "snippet": "The Criminal Court on Tuesday sentenced human rights lawyer Arnon Nampa and three co-defendants to prison terms for royal defamation in connection with speeches made at a rally in September 2020.",
+        "title": "People across Thailand farewell beloved Queen Mother",
+        "link": "https://www.bangkokpost.com/thailand/general/3373521/people-across-thailand-farewell-beloved-queen-mother",
+        "snippet": "People across the country gathered on Wednesday to pay their final respects to Her Majesty Queen Sirikit The Queen Mother, placing sandalwood flowers at local ceremonies held as part of the royal cremation rites.",
         "source_domain": "bangkokpost.com",
         "outlet_name": "Bangkok Post \u2014 Top Stories",
-        "published_utc": "2026-12-15T08:46:00+00:00",
+        "published_utc": "2026-12-16T08:02:00+00:00",
         "stack": "Southeast Asia (SEA)",
         "stack_tag": "SEA",
-        "score": 34.8,
+        "score": 34.6,
         "corroboration_count": 1,
         "corroborating_outlets": [
           "Bangkok Post \u2014 Top Stories"
         ]
       },
       {
-        "title": "Divided Prachachat Party votes to quit coalition",
-        "link": "https://www.bangkokpost.com/thailand/politics/3372969/divided-prachachat-party-votes-to-quit-coalition",
-        "snippet": "The Prachachat Party has voted to withdraw from the coalition government, prompting co-founder Wan Muhamad Noor Matha and his brother Sukarno Matha to resign from senior party positions in protest against the decision.",
-        "source_domain": "bangkokpost.com",
-        "outlet_name": "Bangkok Post \u2014 Top Stories",
-        "published_utc": "2026-12-15T13:37:00+00:00",
+        "title": "DPM Gan congratulates new Indonesian Vice-President Andi Amran Sulaiman",
+        "link": "https://www.channelnewsasia.com/singapore/dpm-gan-congratulates-new-indonesian-vice-president-andi-amran-sulaiman-6720201",
+        "snippet": "Indonesian Vice-President Andi Amran Sulaimanin was inaugurated on Friday after his predecessor Gibran Rakabuming Raka resigned last month",
+        "source_domain": "channelnewsasia.com",
+        "outlet_name": "CNA \u2014 Singapore",
+        "published_utc": "2026-12-16T10:32:34+00:00",
         "stack": "Southeast Asia (SEA)",
         "stack_tag": "SEA",
-        "score": 33.8,
+        "score": 31.7,
+        "corroboration_count": 1,
+        "corroborating_outlets": [
+          "CNA \u2014 Singapore"
+        ]
+      },
+      {
+        "title": "Crowds gather to pay final respects to Queen Mother",
+        "link": "https://www.bangkokpost.com/thailand/general/3373445/crowds-gather-to-pay-final-respects-to-queen-mother",
+        "snippet": "The crowd was building rapidly for the Royal Cremation of Her Majesty Queen Sirikit The Queen Mother in Bangkok on Wednesday, many arriving long before dawn to ensure a good viewing spot along the procession route to...",
+        "source_domain": "bangkokpost.com",
+        "outlet_name": "Bangkok Post \u2014 Top Stories",
+        "published_utc": "2026-12-16T04:10:00+00:00",
+        "stack": "Southeast Asia (SEA)",
+        "stack_tag": "SEA",
+        "score": 30.0,
         "corroboration_count": 1,
         "corroborating_outlets": [
           "Bangkok Post \u2014 Top Stories"
         ]
       },
       {
-        "title": "Cabinet approves increase in rooftop solar subsidies",
-        "link": "https://www.bangkokpost.com/business/general/3372901/thailands-cabinet-approves-increase-in-rooftop-solar-subsidies",
-        "snippet": "Thailand's cabinet \u200bhas \u200bapproved an \u200cincrease in rooftop solar subsidies to 75,000 \u200bbaht \u2060per household, up from \u200c50,000 baht, Deputy Interior Minister Polapee Suwunchwee \u2060said on Tuesday.",
+        "title": "Motor Expo sees record-high vehicle bookings over 12 days",
+        "link": "https://www.bangkokpost.com/business/motoring/3373175/motor-expo-sees-recordhigh-vehicle-bookings-over-12-days",
+        "snippet": "Vehicle bookings during the 12-day Motor Expo have reached 94,871 cars and 11,757 motorcycles, marking an all-time high since the event began.",
         "source_domain": "bangkokpost.com",
         "outlet_name": "Bangkok Post \u2014 Top Stories",
-        "published_utc": "2026-12-15T07:16:00+00:00",
+        "published_utc": "2026-12-15T22:00:00+00:00",
         "stack": "Southeast Asia (SEA)",
         "stack_tag": "SEA",
-        "score": 33.2,
-        "corroboration_count": 1,
-        "corroborating_outlets": [
-          "Bangkok Post \u2014 Top Stories"
-        ]
-      },
-      {
-        "title": "Policeman killed when bus crashes into checkpoint",
-        "link": "https://www.bangkokpost.com/thailand/general/3372924/policeman-killed-when-bus-crashes-into-checkpoint",
-        "snippet": "KHON KAEN - A police officer was killed when a passenger bus travelling from Khon Kaen to Bangkok crashed into a traffic checkpoint in Ban Hat district on Tuesday morning.",
-        "source_domain": "bangkokpost.com",
-        "outlet_name": "Bangkok Post \u2014 Top Stories",
-        "published_utc": "2026-12-15T09:03:00+00:00",
-        "stack": "Southeast Asia (SEA)",
-        "stack_tag": "SEA",
-        "score": 30.9,
+        "score": 27.5,
         "corroboration_count": 1,
         "corroborating_outlets": [
           "Bangkok Post \u2014 Top Stories"
@@ -193,6 +192,21 @@
       }
     ],
     "World Affairs": [
+      {
+        "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+        "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+        "snippet": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
+        "source_domain": "bbc.co.uk",
+        "outlet_name": "BBC \u2014 World",
+        "published_utc": "2026-12-15T21:32:38+00:00",
+        "stack": "World Affairs",
+        "stack_tag": "WORLD",
+        "score": 42.3,
+        "corroboration_count": 1,
+        "corroborating_outlets": [
+          "BBC \u2014 World"
+        ]
+      },
       {
         "title": "Venezuela Pardons More Than 1,000 People, Including Political Prisoners",
         "link": "https://www.nytimes.com/2026/12/15/world/americas/venezuela-pardons-political-prisoners-delcy-rodriguez.html",
@@ -202,10 +216,25 @@
         "published_utc": "2026-12-15T16:20:26+00:00",
         "stack": "World Affairs",
         "stack_tag": "WORLD",
-        "score": 51.0,
+        "score": 42.1,
         "corroboration_count": 2,
         "corroborating_outlets": [
           "BBC \u2014 World",
+          "The New York Times \u2014 World"
+        ]
+      },
+      {
+        "title": "Russia and Ukraine Swap Record Number of POWs",
+        "link": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html",
+        "snippet": "The exchange, which is expected to see more than 3,000 prisoners return home, was brokered by the United States.",
+        "source_domain": "nytimes.com",
+        "outlet_name": "The New York Times \u2014 World",
+        "published_utc": "2026-12-15T21:50:06+00:00",
+        "stack": "World Affairs",
+        "stack_tag": "WORLD",
+        "score": 41.4,
+        "corroboration_count": 1,
+        "corroborating_outlets": [
           "The New York Times \u2014 World"
         ]
       },
@@ -218,103 +247,73 @@
         "published_utc": "2026-12-15T11:21:45+00:00",
         "stack": "World Affairs",
         "stack_tag": "WORLD",
-        "score": 47.9,
+        "score": 38.0,
         "corroboration_count": 2,
         "corroborating_outlets": [
           "BBC \u2014 World",
-          "The New York Times \u2014 World"
-        ]
-      },
-      {
-        "title": "Russia and Ukraine begin largest prisoner exchange of the war",
-        "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-        "snippet": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
-        "source_domain": "bbc.co.uk",
-        "outlet_name": "BBC \u2014 World",
-        "published_utc": "2026-12-15T17:38:11+00:00",
-        "stack": "World Affairs",
-        "stack_tag": "WORLD",
-        "score": 47.5,
-        "corroboration_count": 1,
-        "corroborating_outlets": [
-          "BBC \u2014 World"
-        ]
-      },
-      {
-        "title": "Russia and Ukraine Swap Record Number of POWs",
-        "link": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html",
-        "snippet": "The exchange, which is expected to see more than 3,000 prisoners return home, was brokered by the United States.",
-        "source_domain": "nytimes.com",
-        "outlet_name": "The New York Times \u2014 World",
-        "published_utc": "2026-12-15T18:27:02+00:00",
-        "stack": "World Affairs",
-        "stack_tag": "WORLD",
-        "score": 39.8,
-        "corroboration_count": 1,
-        "corroborating_outlets": [
           "The New York Times \u2014 World"
         ]
       }
     ],
     "Geopolitics": [
       {
-        "title": "How Gadi Eisenkot Navigated Intrigue and Deception to Become Israel\u2019s Prime Minister",
-        "link": "https://www.nytimes.com/2026/12/15/world/middleeast/israel-eisenkot-prime-minister.html",
-        "snippet": "Even Gadi Eisenkot thought the odds were against him after a disappointing election result. The former military chief overcame repeated hurdles to oust Benjamin Netanyahu.",
+        "title": "Why Modern Wars Last So Long",
+        "link": "https://www.nytimes.com/2026/12/15/world/war-sudan-ukraine-drones-ice.html",
+        "snippet": "Armed conflicts around the world aren\u2019t just multiplying. They\u2019re also lasting longer.",
         "source_domain": "nytimes.com",
         "outlet_name": "The New York Times \u2014 World",
-        "published_utc": "2026-12-15T10:02:23+00:00",
+        "published_utc": "2026-12-16T05:40:11+00:00",
         "stack": "Geopolitics",
         "stack_tag": "GEOPOLITICS",
-        "score": 38.3,
+        "score": 37.7,
         "corroboration_count": 1,
         "corroborating_outlets": [
           "The New York Times \u2014 World"
         ]
       },
       {
-        "title": "A politician said Jesus' family would be arrested by ICE. A fierce debate ensued",
-        "link": "https://www.npr.org/2026/12/15/nx-s1-6079848/a-politician-said-jesus-family-would-be-arrested-by-ice-a-fierce-debate-ensued",
-        "snippet": "\"If the Holy Family came to America today, Joseph would be picked up by ICE on his way to work,\" said Senator-elect James Talarico of Texas. That comment led to pushback from ICE and conservative pastors.",
-        "source_domain": "npr.org",
-        "outlet_name": "NPR \u2014 National",
-        "published_utc": "2026-12-15T16:53:24+00:00",
+        "title": "AI labs take down Russian military recruiting scam",
+        "link": "https://www.bangkokpost.com/world/3373405/ai-labs-take-down-russian-military-recruiting-scam",
+        "snippet": "Anthropic, OpenAI and Meta for the first time have jointly expoed a disinformation campaign, disrupting a Russian firm that used AI tools to power a scam that duped young men into fighting in Ukraine.",
+        "source_domain": "bangkokpost.com",
+        "outlet_name": "Bangkok Post \u2014 Top Stories",
+        "published_utc": "2026-12-16T07:45:00+00:00",
         "stack": "Geopolitics",
         "stack_tag": "GEOPOLITICS",
-        "score": 34.2,
+        "score": 33.5,
         "corroboration_count": 1,
         "corroborating_outlets": [
-          "NPR \u2014 National"
+          "Bangkok Post \u2014 Top Stories"
         ]
       },
       {
-        "title": "Argentina president keeps cards close to his chest at G20 summit amid 200-year UK territory dispute",
-        "link": "https://www.foxnews.com/world/argentina-president-keeps-cards-close-chest-g20-summit-amid-200-year-uk-territory-dispute",
-        "snippet": "Javier Milei skipped the Falkland Islands dispute in his G20 Summit opening speech, but an ally says Argentina's claim to the islands is top of mind.",
-        "source_domain": "foxnews.com",
-        "outlet_name": "Fox News \u2014 World",
-        "published_utc": "2026-12-15T18:38:44+00:00",
+        "title": "The 2027 market surprises that could catch investors off guard: $50 oil, surging silver and a Japanese bond boom",
+        "link": "https://www.marketwatch.com/story/the-2027-market-surprises-that-could-catch-investors-off-guard-50-oil-surging-silver-and-a-japanese-bond-boom-685d7084?mod=mw_rss_topstories",
+        "snippet": "With the unpredictability of geopolitics and markets\u2019 reaction to them in mind, Indosuez Wealth Management outlined a list of potential surprises that might wrongfoot investors in 2027.",
+        "source_domain": "marketwatch.com",
+        "outlet_name": "MarketWatch \u2014 Top Stories",
+        "published_utc": "2026-12-16T10:11:00+00:00",
         "stack": "Geopolitics",
         "stack_tag": "GEOPOLITICS",
-        "score": 27.9,
+        "score": 31.5,
         "corroboration_count": 1,
         "corroborating_outlets": [
-          "Fox News \u2014 World"
+          "MarketWatch \u2014 Top Stories"
         ]
       },
       {
-        "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
-        "link": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
-        "snippet": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
-        "source_domain": "techcrunch.com",
-        "outlet_name": "TechCrunch",
-        "published_utc": "2026-12-15T14:00:00+00:00",
+        "title": "Thai mercenary killed, lured abroad to die for Russia",
+        "link": "https://www.bangkokpost.com/thailand/general/3373449/thai-mercenary-killed-lured-abroad-to-die-for-russia",
+        "snippet": "The family of a 54-year-old Thai man who died after being recruited by Russia's military is seeking answers from a recruitment broker accused of luring him abroad with promises of lucrative overseas employment.",
+        "source_domain": "bangkokpost.com",
+        "outlet_name": "Bangkok Post \u2014 Top Stories",
+        "published_utc": "2026-12-16T04:46:00+00:00",
         "stack": "Geopolitics",
         "stack_tag": "GEOPOLITICS",
-        "score": 27.0,
+        "score": 31.3,
         "corroboration_count": 1,
         "corroborating_outlets": [
-          "TechCrunch"
+          "Bangkok Post \u2014 Top Stories"
         ]
       }
     ],
@@ -325,183 +324,184 @@
         "snippet": "The test, Galleri, is already sold in the United States, but the approval could open the door for wider use. Many cancer specialists say it has not been proven to benefit patients.",
         "source_domain": "nytimes.com",
         "outlet_name": "The New York Times \u2014 Health",
-        "published_utc": "2026-12-15T18:03:58+00:00",
+        "published_utc": "2026-12-15T22:16:15+00:00",
         "stack": "Healthcare & Biotech",
         "stack_tag": "HEALTH",
-        "score": 43.7,
+        "score": 52.6,
+        "corroboration_count": 2,
+        "corroborating_outlets": [
+          "Ars Technica",
+          "The New York Times \u2014 Health"
+        ]
+      },
+      {
+        "title": "FDA approves unproven blood test for multiple cancers; experts wary",
+        "link": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/",
+        "snippet": "The $800 test raises concerns about scary false positives and dangerous false negatives.",
+        "source_domain": "arstechnica.com",
+        "outlet_name": "Ars Technica",
+        "published_utc": "2026-12-15T23:33:33+00:00",
+        "stack": "Healthcare & Biotech",
+        "stack_tag": "HEALTH",
+        "score": 51.1,
+        "corroboration_count": 2,
+        "corroborating_outlets": [
+          "Ars Technica",
+          "The New York Times \u2014 Health"
+        ]
+      },
+      {
+        "title": "Blood Test Risks Fruitless Hunts for Cancer, Experts Warn",
+        "link": "https://www.nytimes.com/2026/12/15/science/grail-galleri-blood-test-cancer-confusion.html",
+        "snippet": "A newly approved cancer-detection test could lead to confusion and huge demand for follow-up testing.",
+        "source_domain": "nytimes.com",
+        "outlet_name": "The New York Times \u2014 Health",
+        "published_utc": "2026-12-15T19:43:55+00:00",
+        "stack": "Healthcare & Biotech",
+        "stack_tag": "HEALTH",
+        "score": 42.5,
         "corroboration_count": 1,
         "corroborating_outlets": [
           "The New York Times \u2014 Health"
         ]
       },
       {
-        "title": "STAT+: FDA grants broad approval to Grail\u2019s cancer detection blood test",
-        "link": "https://www.statnews.com/2026/12/15/fda-grants-broad-approval-to-grail-cancer-detection-blood-test/?utm_campaign=rss",
-        "snippet": "The FDA for the first time has approved a test meant to screen for multiple types of cancer, green-lighting the Galleri test developed by Grail.",
-        "source_domain": "statnews.com",
-        "outlet_name": "STAT News",
-        "published_utc": "2026-12-15T16:45:31+00:00",
-        "stack": "Healthcare & Biotech",
-        "stack_tag": "HEALTH",
-        "score": 35.1,
-        "corroboration_count": 1,
-        "corroborating_outlets": [
-          "STAT News"
-        ]
-      },
-      {
-        "title": "First FDA Approval for Multi-Cancer Detection Blood Test for Adults Aged 50 and Older",
-        "link": "http://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older",
-        "snippet": "The FDA approved Galleri, a prescription blood test that uses a single blood draw to screen for multiple types of cancer in adults aged 50 years and older who are not already being evaluated for suspected cancer.",
-        "source_domain": "fda.gov",
-        "outlet_name": "FDA \u2014 Press Releases",
-        "published_utc": "2026-12-15T16:37:40+00:00",
-        "stack": "Healthcare & Biotech",
-        "stack_tag": "HEALTH",
-        "score": 35.1,
-        "corroboration_count": 1,
-        "corroborating_outlets": [
-          "FDA \u2014 Press Releases"
-        ]
-      },
-      {
-        "title": "\u2018Calling Hospital After Hospital\u2019: South Korea\u2019s E.R. Fix Yet to Reach Patients",
-        "link": "https://www.nytimes.com/2026/12/15/world/asia/south-korea-er-ambulance-hospital-care.html",
-        "snippet": "A new system is meant to help people find emergency care quickly, the government has declared. But the new rules are months away from taking effect.",
+        "title": "Infant Dies After Raccoon Attack at Unregistered Day Care Center in Florida",
+        "link": "https://www.nytimes.com/2026/12/15/us/baby-dead-raccoon-attack-florida.html",
+        "snippet": "The child, a 4-month-old girl, had just been fed and was left alone in a bedroom when she was attacked by the raccoon, who was kept as a pet.",
         "source_domain": "nytimes.com",
-        "outlet_name": "The New York Times \u2014 World",
-        "published_utc": "2026-12-15T07:28:17+00:00",
+        "outlet_name": "The New York Times \u2014 U.S.",
+        "published_utc": "2026-12-16T00:20:12+00:00",
         "stack": "Healthcare & Biotech",
         "stack_tag": "HEALTH",
-        "score": 34.3,
+        "score": 41.4,
         "corroboration_count": 1,
         "corroborating_outlets": [
-          "The New York Times \u2014 World"
+          "The New York Times \u2014 U.S."
         ]
       }
     ],
     "Technology & AI": [
       {
-        "title": "How Russian Operators Used AI to Lure Foreigners Into War in Ukraine",
-        "link": "https://www.nytimes.com/2026/12/15/us/politics/russia-ukraine-war-ai-recruitment-foreign-soldiers.html",
-        "snippet": "Anthropic, OpenAI and Meta said recruiters in Russia were using their platforms to trick young men in Africa and elsewhere to fight in Ukraine.",
-        "source_domain": "nytimes.com",
-        "outlet_name": "The New York Times \u2014 U.S.",
-        "published_utc": "2026-12-15T17:46:42+00:00",
-        "stack": "Technology & AI",
-        "stack_tag": "TECH",
-        "score": 43.6,
-        "corroboration_count": 1,
-        "corroborating_outlets": [
-          "The New York Times \u2014 U.S."
-        ]
-      },
-      {
-        "title": "They Work in Silicon Valley but Fly Back for Finals. They\u2019re \u2018Vibeschooling.\u2019",
-        "link": "https://www.nytimes.com/2026/12/15/business/vibeschooling-ai-college-students.html",
-        "snippet": "Some college tech prodigies, lured by the A.I. boom, are putting jobs over education \u2014 but still feel uneasy enough to hedge their bets.",
+        "title": "How Nvidia\u2019s Chips Transformed A.I. Technology",
+        "link": "https://www.nytimes.com/video/business/100000011327119/nvidia-chips-ai.html",
+        "snippet": "Cade Metz, a technology reporter for The New York Times, explains how Nvidia chips originally built to render graphics in video games have become critical to the artificial intelligence revolution.",
         "source_domain": "nytimes.com",
         "outlet_name": "The New York Times \u2014 Business",
-        "published_utc": "2026-12-15T15:44:03+00:00",
+        "published_utc": "2026-12-16T10:06:29+00:00",
         "stack": "Technology & AI",
         "stack_tag": "TECH",
-        "score": 40.7,
+        "score": 43.5,
         "corroboration_count": 1,
         "corroborating_outlets": [
           "The New York Times \u2014 Business"
         ]
       },
       {
-        "title": "Tesla gets green light to sell its assisted driving software across the EU",
-        "link": "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/",
-        "snippet": "The 27-member European Union voted to approve Tesla's advanced driving system, helping Elon Musk possibly achieve one of the goals he needs for his $1 trillion pay package.",
-        "source_domain": "techcrunch.com",
-        "outlet_name": "TechCrunch",
-        "published_utc": "2026-12-15T17:25:56+00:00",
+        "title": "How Hackers Are Stealing Your Deepest Secrets",
+        "link": "https://www.nytimes.com/2026/12/16/technology/hackers-ai-cyberattack-ransom.html",
+        "snippet": "They are using artificial intelligence to find easy targets, extract compromising information, and shake down patients and consumers.",
+        "source_domain": "nytimes.com",
+        "outlet_name": "The New York Times \u2014 Business",
+        "published_utc": "2026-12-16T10:02:31+00:00",
         "stack": "Technology & AI",
         "stack_tag": "TECH",
-        "score": 40.4,
+        "score": 40.5,
         "corroboration_count": 1,
         "corroborating_outlets": [
-          "TechCrunch"
+          "The New York Times \u2014 Business"
         ]
       },
       {
-        "title": "Arctic saw record greening, worsening ocean acidification in 2026",
-        "link": "https://arstechnica.com/science/2026/12/arctic-saw-record-greening-worsening-ocean-acidification-in-2026/",
-        "snippet": "Arctic\u2019s Pacific Basin is now the first ocean basin with extensive corrosive conditions.",
-        "source_domain": "arstechnica.com",
-        "outlet_name": "Ars Technica",
-        "published_utc": "2026-12-15T15:33:28+00:00",
+        "title": "Best Laptop Deals (2026): 5 Winners I\u2019ve Tested Myself",
+        "link": "https://www.wired.com/story/best-laptop-deals-december-2026/",
+        "snippet": "Whether it\u2019s a MacBook or budget Windows device, these laptop deals take hundreds off the retail price.",
+        "source_domain": "wired.com",
+        "outlet_name": "Wired",
+        "published_utc": "2026-12-16T10:45:00+00:00",
         "stack": "Technology & AI",
         "stack_tag": "TECH",
-        "score": 37.6,
+        "score": 39.8,
         "corroboration_count": 1,
         "corroborating_outlets": [
-          "Ars Technica"
+          "Wired"
+        ]
+      },
+      {
+        "title": "Stolen Nvidia Chips Worth $200 Million Are Recovered in California",
+        "link": "https://www.nytimes.com/2026/12/16/us/california-nvidia-stolen-chips.html",
+        "snippet": "The chips were stored in two tractor-trailers, the police said, describing the heist as the work of a sophisticated criminal syndicate.",
+        "source_domain": "nytimes.com",
+        "outlet_name": "The New York Times \u2014 U.S.",
+        "published_utc": "2026-12-16T07:15:03+00:00",
+        "stack": "Technology & AI",
+        "stack_tag": "TECH",
+        "score": 39.3,
+        "corroboration_count": 1,
+        "corroborating_outlets": [
+          "The New York Times \u2014 U.S."
         ]
       }
     ],
     "Business & Finance": [
       {
-        "title": "Plane Collision at JFK Airport Leaves at Least 3 Injured",
-        "link": "https://www.nytimes.com/2026/12/15/nyregion/jfk-airport-planes-collision.html",
-        "snippet": "The tails of two planes struck each other on a terminal ramp at John F. Kennedy International Airport on Tuesday, officials said. The injuries were not life-threatening.",
+        "title": "How to Protect Your Private Information From Hackers",
+        "link": "https://www.nytimes.com/2026/12/16/technology/personaltech/passwords-digital-security-tips.html",
+        "snippet": "You can\u2019t prevent data breaches, but you can try to limit your exposure.",
         "source_domain": "nytimes.com",
         "outlet_name": "The New York Times \u2014 Business",
-        "published_utc": "2026-12-15T17:28:46+00:00",
+        "published_utc": "2026-12-16T10:04:28+00:00",
         "stack": "Business & Finance",
         "stack_tag": "FINANCE",
-        "score": 47.4,
-        "corroboration_count": 2,
-        "corroborating_outlets": [
-          "CNA \u2014 Singapore",
-          "The New York Times \u2014 Business"
-        ]
-      },
-      {
-        "title": "Former Tesla Executive Sterling Anderson Could Succeed Mary Barra at GM",
-        "link": "https://www.nytimes.com/2026/12/15/business/general-motors-sterling-anderson-mary-barra.html",
-        "snippet": "General Motors appointed Sterling Anderson, a former Tesla executive, its next president, a position from which he could become chief executive when Ms. Barra retires.",
-        "source_domain": "nytimes.com",
-        "outlet_name": "The New York Times \u2014 Business",
-        "published_utc": "2026-12-15T17:23:10+00:00",
-        "stack": "Business & Finance",
-        "stack_tag": "FINANCE",
-        "score": 43.4,
+        "score": 42.5,
         "corroboration_count": 1,
         "corroborating_outlets": [
           "The New York Times \u2014 Business"
         ]
       },
       {
-        "title": "Is Oracle\u2019s Good News Enough to Bolster the A.I. Rally?",
-        "link": "https://www.nytimes.com/2026/12/15/business/dealbook/oracle-ai-stocks.html",
-        "snippet": "The technology company reported solid results and a strong sales outlook, easing fears of a wider slowdown.",
+        "title": "Families of Sailors Killed in the Strait of Hormuz Face Hurdles to Bring Them Home",
+        "link": "https://www.nytimes.com/2026/12/16/business/iran-war-strait-hormuz-ship-sailors-dead.html",
+        "snippet": "Hammad Obaida was one of at least 31 civilian sailors killed in attacks on ships. His family worked for three months to get his remains sent home.",
         "source_domain": "nytimes.com",
         "outlet_name": "The New York Times \u2014 Business",
-        "published_utc": "2026-12-15T13:05:17+00:00",
+        "published_utc": "2026-12-16T10:04:22+00:00",
         "stack": "Business & Finance",
         "stack_tag": "FINANCE",
-        "score": 37.6,
+        "score": 41.5,
         "corroboration_count": 1,
         "corroborating_outlets": [
           "The New York Times \u2014 Business"
         ]
       },
       {
-        "title": "\u2018Buena Vista Social Club\u2019 Hits Rare Broadway Milestone: Profitability",
-        "link": "https://www.nytimes.com/2026/12/15/theater/buena-vista-social-club-broadway-recoup.html",
-        "snippet": "The musical, which opened in 2025, has just one more month left in its Broadway run, but it will live on in touring productions.",
-        "source_domain": "nytimes.com",
-        "outlet_name": "The New York Times \u2014 Business",
-        "published_utc": "2026-12-15T13:00:06+00:00",
+        "title": "The scandal that \u2018shook Warren to his core\u2019 \u2014 and why Buffett passed on Nvidia, according to longtime Berkshire insider Todd Combs",
+        "link": "https://www.marketwatch.com/story/the-scandal-that-shook-warren-to-his-core-and-why-buffett-passed-on-nvidia-according-to-longtime-berkshire-insider-todd-combs-1f5a4012?mod=mw_rss_topstories",
+        "snippet": "Todd Combs, former one-time Berkshire Hathaway heir appointee, reflects on what he learned from Warren Buffett.",
+        "source_domain": "marketwatch.com",
+        "outlet_name": "MarketWatch \u2014 Top Stories",
+        "published_utc": "2026-12-16T10:49:00+00:00",
         "stack": "Business & Finance",
         "stack_tag": "FINANCE",
-        "score": 36.6,
+        "score": 40.8,
         "corroboration_count": 1,
         "corroborating_outlets": [
-          "The New York Times \u2014 Business"
+          "MarketWatch \u2014 Top Stories"
+        ]
+      },
+      {
+        "title": "\u2018I\u2019m so stressed\u2019: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who\u2019s right?",
+        "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
+        "snippet": "\u201cShe makes $40,000 a year, and I make close to $150,000.\u201d",
+        "source_domain": "marketwatch.com",
+        "outlet_name": "MarketWatch \u2014 Top Stories",
+        "published_utc": "2026-12-16T11:15:00+00:00",
+        "stack": "Business & Finance",
+        "stack_tag": "FINANCE",
+        "score": 36.0,
+        "corroboration_count": 1,
+        "corroborating_outlets": [
+          "MarketWatch \u2014 Top Stories"
         ]
       }
     ]
