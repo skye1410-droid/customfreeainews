@@ -1,85 +1,82 @@
 {
-  "generated_at": "2026-12-29T06:20:40.885864+00:00",
+  "generated_at": "2026-12-30T05:27:48.621446+00:00",
   "mode": "daily",
   "window_hours": 24,
   "stacks": {
     "Singapore": [
       {
-        "title": "Second Finance Minister Jeffrey Siow to deliver Singapore\u2019s Budget 2027 on Feb 12",
-        "link": "https://www.businesstimes.com.sg/singapore/second-finance-minister-jeffrey-siow-deliver-singapores-budget-2027-feb-12",
-        "snippet": "This will be the first time in 20 years that MOF\u2019s second minister will deliver the Budget statement in Parliament",
-        "source_domain": "businesstimes.com.sg",
-        "outlet_name": "The Business Times \u2014 Singapore",
-        "published_utc": "2026-12-29T02:00:00+00:00",
-        "stack": "Singapore",
-        "stack_tag": "SG",
-        "score": 61.2,
-        "corroboration_count": 3,
-        "corroborating_outlets": [
-          "CNA \u2014 Singapore",
-          "The Business Times \u2014 Singapore",
-          "The Straits Times \u2014 Singapore"
-        ]
-      },
-      {
-        "title": "Second Finance Minister Jeffrey Siow to deliver Budget 2027 speech on Feb 12",
-        "link": "https://www.straitstimes.com/singapore/second-finance-minister-jeffrey-siow-to-deliver-budget-2027-speech-on-feb-12",
-        "snippet": "This will be the first time in 20 years the speech is delivered by the second finance minister and not the minister.",
-        "source_domain": "straitstimes.com",
-        "outlet_name": "The Straits Times \u2014 Singapore",
-        "published_utc": "2026-12-29T02:00:00+00:00",
-        "stack": "Singapore",
-        "stack_tag": "SG",
-        "score": 55.2,
-        "corroboration_count": 3,
-        "corroborating_outlets": [
-          "CNA \u2014 Singapore",
-          "The Business Times \u2014 Singapore",
-          "The Straits Times \u2014 Singapore"
-        ]
-      },
-      {
-        "title": "Second Minister for Finance Jeffrey Siow to deliver Budget 2027 on Feb 12",
-        "link": "https://www.channelnewsasia.com/singapore/budget-2027-feb-12-mof-jeffrey-siow-6740496",
-        "snippet": "Budget 2027 will be broadcast live on television and radio. It will also be streamed live on the Singapore Budget website.",
+        "title": "More than 1 million HDB households to receive double U-Save, S&CC rebates in January",
+        "link": "https://www.channelnewsasia.com/singapore/hdb-utilities-u-save-electricity-gas-rebates-january-6742441",
+        "snippet": "Eligible households will receive between S$110 and S$190 in U-Save rebates and up to half a month of service and conservancy charges rebates, depending on their flat type.",
         "source_domain": "channelnewsasia.com",
         "outlet_name": "CNA \u2014 Singapore",
-        "published_utc": "2026-12-29T02:00:00+00:00",
+        "published_utc": "2026-12-30T05:00:19+00:00",
         "stack": "Singapore",
         "stack_tag": "SG",
-        "score": 52.2,
-        "corroboration_count": 3,
-        "corroborating_outlets": [
-          "CNA \u2014 Singapore",
-          "The Business Times \u2014 Singapore",
-          "The Straits Times \u2014 Singapore"
-        ]
-      },
-      {
-        "title": "Is the US attack on Cuba legal?",
-        "link": "https://www.channelnewsasia.com/world/us-attack-strike-cuba-havana-legality-6740356",
-        "snippet": "UN Secretary-General Antonio Guterres said the attacks violated international law, which prohibits the use of force in international relations except for narrow exceptions.",
-        "source_domain": "channelnewsasia.com",
-        "outlet_name": "CNA \u2014 Singapore",
-        "published_utc": "2026-12-29T04:17:00+00:00",
-        "stack": "Singapore",
-        "stack_tag": "SG",
-        "score": 51.1,
+        "score": 49.8,
         "corroboration_count": 2,
         "corroborating_outlets": [
-          "BBC \u2014 World",
-          "CNA \u2014 Singapore"
+          "CNA \u2014 Singapore",
+          "The Straits Times \u2014 Singapore"
+        ]
+      },
+      {
+        "title": "Over 1 million Singaporean households to get U-Save, S&CC rebates in January",
+        "link": "https://www.straitstimes.com/singapore/over-1-million-singaporean-households-to-get-u-save-scc-rebates-in-january",
+        "snippet": "Eligible households will receive up to $190 in U-Save rebates and up to 0.5 months in S&CC rebates.",
+        "source_domain": "straitstimes.com",
+        "outlet_name": "The Straits Times \u2014 Singapore",
+        "published_utc": "2026-12-30T05:00:00+00:00",
+        "stack": "Singapore",
+        "stack_tag": "SG",
+        "score": 49.8,
+        "corroboration_count": 2,
+        "corroborating_outlets": [
+          "CNA \u2014 Singapore",
+          "The Straits Times \u2014 Singapore"
+        ]
+      },
+      {
+        "title": "Electricity tariff for Singapore households to increase by 7.3% in Q1 2027",
+        "link": "https://www.businesstimes.com.sg/singapore/electricity-tariff-singapore-households-increase-7-3-q1-2027",
+        "snippet": "EMA says global fuel prices could continue to fluctuate in response to uncertain geopolitical developments",
+        "source_domain": "businesstimes.com.sg",
+        "outlet_name": "The Business Times \u2014 Singapore",
+        "published_utc": "2026-12-30T04:59:56+00:00",
+        "stack": "Singapore",
+        "stack_tag": "SG",
+        "score": 48.8,
+        "corroboration_count": 2,
+        "corroborating_outlets": [
+          "The Business Times \u2014 Singapore",
+          "The Straits Times \u2014 Singapore"
+        ]
+      },
+      {
+        "title": "Electricity tariff for Singapore households to increase by 7.3% in first quarter of 2027",
+        "link": "https://www.straitstimes.com/singapore/electricity-tariff-for-singapore-households-to-increase-by-7-3-in-first-quarter-of-2027",
+        "snippet": "The gas tariff will increase by 4.1% to 22.32 cents per kWh from January to March 2027.",
+        "source_domain": "straitstimes.com",
+        "outlet_name": "The Straits Times \u2014 Singapore",
+        "published_utc": "2026-12-30T04:23:22+00:00",
+        "stack": "Singapore",
+        "stack_tag": "SG",
+        "score": 47.6,
+        "corroboration_count": 2,
+        "corroborating_outlets": [
+          "The Business Times \u2014 Singapore",
+          "The Straits Times \u2014 Singapore"
         ]
       }
     ],
     "United States": [
       {
-        "title": "Cuba Updates: Trump Claims U.S. Faced \u2018Direct\u2019 Threat While Warning Leaders in Havana",
-        "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
-        "snippet": "The U.S. strikes on a Cuban military installation were a dramatic escalation of President Trump\u2019s campaign to bring down the Communist government. Cuba said it posed no danger and vowed to defend its sovereignty.",
+        "title": "Cuba Updates: Nations Spar at U.N. Meeting Over U.S. Attack on Havana",
+        "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
+        "snippet": "The U.S. ambassador defended the internationally condemned strikes in Havana, while the representative from Cuba said it was a peaceful country. President Trump is hosting Latin American leaders for dinner at his South...",
         "source_domain": "nytimes.com",
         "outlet_name": "The New York Times \u2014 World",
-        "published_utc": "2026-12-29T06:07:30+00:00",
+        "published_utc": "2026-12-30T05:12:18+00:00",
         "stack": "United States",
         "stack_tag": "US",
         "score": 49.9,
@@ -89,109 +86,107 @@
         ]
       },
       {
-        "title": "Democrats push war powers measure after Trump's strikes on Cuba",
-        "link": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
-        "snippet": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
-        "source_domain": "bbc.co.uk",
-        "outlet_name": "BBC \u2014 World",
-        "published_utc": "2026-12-29T01:41:10+00:00",
+        "title": "Rubio Spoke on Phone to Castro\u2019s Grandson After U.S. Attack on Cuba",
+        "link": "https://www.nytimes.com/2026/12/29/us/politics/rubio-castro-cuba-strike.html",
+        "snippet": "Secretary of State Marco Rubio said on the call that the U.S. was still looking to strike a deal and could take further military action if there was no progress.",
+        "source_domain": "nytimes.com",
+        "outlet_name": "The New York Times \u2014 U.S.",
+        "published_utc": "2026-12-30T02:25:01+00:00",
         "stack": "United States",
         "stack_tag": "US",
-        "score": 48.1,
+        "score": 46.7,
+        "corroboration_count": 1,
+        "corroborating_outlets": [
+          "The New York Times \u2014 U.S."
+        ]
+      },
+      {
+        "title": "Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
+        "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+        "snippet": "The US president has sought to justify Monday's strike on Cuba, which the UN chief says violated international law.",
+        "source_domain": "bbc.co.uk",
+        "outlet_name": "BBC \u2014 World",
+        "published_utc": "2026-12-30T05:08:30+00:00",
+        "stack": "United States",
+        "stack_tag": "US",
+        "score": 43.9,
         "corroboration_count": 1,
         "corroborating_outlets": [
           "BBC \u2014 World"
         ]
       },
       {
-        "title": "What Trump Wants in Cuba",
-        "link": "https://www.nytimes.com/2026/12/28/world/cuba-us-strikes-trump-bangladesh.html",
-        "snippet": "The U.S. strikes on Havana represent a major escalation in the president\u2019s push for regional dominance.",
+        "title": "U.S. Attack on Cuba Comes After Year of Economic Crisis and Blackouts",
+        "link": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-blackouts-food-economy.html",
+        "snippet": "For months before Monday\u2019s military strike, Cubans endured blackouts, food lines and soaring prices. Those hardships also represent a threat to the Cuban government\u2019s survival.",
         "source_domain": "nytimes.com",
         "outlet_name": "The New York Times \u2014 World",
-        "published_utc": "2026-12-29T05:51:53+00:00",
+        "published_utc": "2026-12-29T21:17:54+00:00",
         "stack": "United States",
         "stack_tag": "US",
-        "score": 47.8,
-        "corroboration_count": 2,
+        "score": 43.6,
+        "corroboration_count": 1,
         "corroborating_outlets": [
-          "Foreign Policy",
-          "The New York Times \u2014 World"
-        ]
-      },
-      {
-        "title": "What Trump Really Wants From Cuba",
-        "link": "https://foreignpolicy.com/2026/12/28/united-states-trump-cuba-military-strike-protectorate-drones-havana/",
-        "snippet": "The president is looking to reprise a model of U.S. influence that has already failed on the island.",
-        "source_domain": "foreignpolicy.com",
-        "outlet_name": "Foreign Policy",
-        "published_utc": "2026-12-28T15:52:28+00:00",
-        "stack": "United States",
-        "stack_tag": "US",
-        "score": 43.0,
-        "corroboration_count": 2,
-        "corroborating_outlets": [
-          "Foreign Policy",
           "The New York Times \u2014 World"
         ]
       }
     ],
     "Southeast Asia (SEA)": [
       {
-        "title": "Egat to stabilise South's electricity supply",
-        "link": "https://www.bangkokpost.com/business/general/3379535/egat-to-stabilise-souths-electricity-supply",
-        "snippet": "The Electricity Generating Authority of Thailand (Egat) is stepping up efforts to stabilise electricity supply in the southern provinces where demand from the tourism sector has consistently outpaced available capacity.",
+        "title": "Russian tour agency says Vietnam poses challenge to Thailand",
+        "link": "https://www.bangkokpost.com/business/general/3379873/russian-tour-agency-says-vietnam-poses-challenge-to-thailand",
+        "snippet": "Russian tour operators have warned that Vietnam could soon overtake Thailand as Asia's leading tourist destination unless the government takes urgent steps to improve infrastructure, enhance safety and introduce...",
         "source_domain": "bangkokpost.com",
         "outlet_name": "Bangkok Post \u2014 Top Stories",
-        "published_utc": "2026-12-28T23:57:00+00:00",
+        "published_utc": "2026-12-30T00:17:00+00:00",
         "stack": "Southeast Asia (SEA)",
         "stack_tag": "SEA",
-        "score": 33.3,
+        "score": 33.8,
         "corroboration_count": 1,
         "corroborating_outlets": [
           "Bangkok Post \u2014 Top Stories"
         ]
       },
       {
-        "title": "Travelling to Malaysia? Here\u2019s how to fill in the new digital arrival card from Jan 1",
-        "link": "https://www.straitstimes.com/singapore/mdac-required-for-spore-passport-holders-entering-malaysia-from-jan-1-heres-what-you-need-to-know",
-        "snippet": "It is recommended to use the MyNIISe app to submit the Malaysia Digital Arrival Card.",
-        "source_domain": "straitstimes.com",
-        "outlet_name": "The Straits Times \u2014 Singapore",
-        "published_utc": "2026-12-29T04:10:00+00:00",
-        "stack": "Southeast Asia (SEA)",
-        "stack_tag": "SEA",
-        "score": 32.1,
-        "corroboration_count": 1,
-        "corroborating_outlets": [
-          "The Straits Times \u2014 Singapore"
-        ]
-      },
-      {
-        "title": "Chadchart balances city ambitions",
-        "link": "https://www.bangkokpost.com/thailand/general/3379526/chadchart-balances-city-ambitions",
-        "snippet": "Bangkok Governor Chadchart Sittipunt wants to attract international businesses while improving residents' lives, but a 6-billion-baht Green Line burden exposes the city's financial constraints.",
+        "title": "Nursing homes struggle to meet demand",
+        "link": "https://www.bangkokpost.com/property/3379837/nursing-homes-struggle-to-meet-demand",
+        "snippet": "Affordable elderly housing remains in high demand in Thailand, with some provincial nursing homes operating at full capacity despite a concentration of facilities in major economic centres, according to the Real Estate...",
         "source_domain": "bangkokpost.com",
         "outlet_name": "Bangkok Post \u2014 Top Stories",
-        "published_utc": "2026-12-28T23:11:00+00:00",
+        "published_utc": "2026-12-29T22:07:00+00:00",
         "stack": "Southeast Asia (SEA)",
         "stack_tag": "SEA",
-        "score": 31.0,
+        "score": 31.9,
         "corroboration_count": 1,
         "corroborating_outlets": [
           "Bangkok Post \u2014 Top Stories"
         ]
       },
       {
-        "title": "Scammer purge nets 1,126 Thais",
-        "link": "https://www.bangkokpost.com/thailand/general/3379418/scammer-purge-nets-1126-thais",
-        "snippet": "The Foreign Affairs Ministry is providing consular assistance to 1,126 Thais detained in Myanmar over alleged involvement in scam operations, including checking on their welfare and arranging legal support.",
+        "title": "Mine meeting 'encouraging'",
+        "link": "https://www.bangkokpost.com/thailand/general/3379723/mine-meeting-encouraging",
+        "snippet": "Thailand has received an encouraging response from Myanmar to its proposal to examine 33 mines suspected of contributing to river pollution in the North, Deputy Prime Minister Yodchanan Wongsawat said on Tuesday.",
         "source_domain": "bangkokpost.com",
         "outlet_name": "Bangkok Post \u2014 Top Stories",
-        "published_utc": "2026-12-28T21:58:00+00:00",
+        "published_utc": "2026-12-29T20:51:00+00:00",
         "stack": "Southeast Asia (SEA)",
         "stack_tag": "SEA",
-        "score": 29.5,
+        "score": 28.4,
+        "corroboration_count": 1,
+        "corroborating_outlets": [
+          "Bangkok Post \u2014 Top Stories"
+        ]
+      },
+      {
+        "title": "Prospects for 2027",
+        "link": "https://www.bangkokpost.com/business/general/3379870/prospects-for-2027",
+        "snippet": "Amid challenges, the year 2027 is expected to bring opportunities to Thailand's economic and business landscape, driven by shifting consumer behaviour, demographic changes, energy security concerns and the...",
+        "source_domain": "bangkokpost.com",
+        "outlet_name": "Bangkok Post \u2014 Top Stories",
+        "published_utc": "2026-12-29T20:29:00+00:00",
+        "stack": "Southeast Asia (SEA)",
+        "stack_tag": "SEA",
+        "score": 26.3,
         "corroboration_count": 1,
         "corroborating_outlets": [
           "Bangkok Post \u2014 Top Stories"
@@ -200,188 +195,188 @@
     ],
     "World Affairs": [
       {
-        "title": "Why has the US launched an attack on Cuba?",
-        "link": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss",
-        "snippet": "BBC security correspondent Frank Gardner analyses why the US attacked Cuba and what comes next.",
+        "title": "Adoption rights campaigner Philomena Lee dies",
+        "link": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
+        "snippet": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
         "source_domain": "bbc.co.uk",
         "outlet_name": "BBC \u2014 World",
-        "published_utc": "2026-12-28T14:19:07+00:00",
+        "published_utc": "2026-12-30T05:07:00+00:00",
         "stack": "World Affairs",
         "stack_tag": "WORLD",
-        "score": 47.3,
-        "corroboration_count": 2,
-        "corroborating_outlets": [
-          "BBC \u2014 World",
-          "CNA \u2014 Singapore"
-        ]
-      },
-      {
-        "title": "Attacks on Arab Citizens by Israeli Protesters Create Climate of Fear",
-        "link": "https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html",
-        "snippet": "A spate of violence, mostly during antigovernment protests encouraged by former Prime Minister Benjamin Netanyahu, has left some Arabs afraid for their lives.",
-        "source_domain": "nytimes.com",
-        "outlet_name": "The New York Times \u2014 World",
-        "published_utc": "2026-12-28T22:15:01+00:00",
-        "stack": "World Affairs",
-        "stack_tag": "WORLD",
-        "score": 43.6,
-        "corroboration_count": 1,
-        "corroborating_outlets": [
-          "The New York Times \u2014 World"
-        ]
-      },
-      {
-        "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
-        "link": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
-        "snippet": "Hasina\u2019s failed homecoming exposes India\u2019s risky bet on the Awami League and strains ties with Dhaka.",
-        "source_domain": "bbc.co.uk",
-        "outlet_name": "BBC \u2014 World",
-        "published_utc": "2026-12-29T00:02:30+00:00",
-        "stack": "World Affairs",
-        "stack_tag": "WORLD",
-        "score": 40.4,
+        "score": 45.9,
         "corroboration_count": 1,
         "corroborating_outlets": [
           "BBC \u2014 World"
         ]
       },
       {
-        "title": "Crisis drives energy shift",
-        "link": "https://www.bangkokpost.com/business/general/3379589/crisis-drives-energy-shift",
-        "snippet": "A surge in oil prices triggered by the US-Israeli war against Iran in late February has dominated much of 2026, causing widespread disruption to businesses and households.",
-        "source_domain": "bangkokpost.com",
-        "outlet_name": "Bangkok Post \u2014 Top Stories",
-        "published_utc": "2026-12-28T23:35:00+00:00",
+        "title": "Pope Leo XIV's Vatican household welcomes a 6-month-old Chow Chow puppy named Max",
+        "link": "https://www.foxnews.com/world/pope-leo-xiv-vatican-household-welcomes-6-month-old-chow-chow-puppy-named-max",
+        "snippet": "Pope Leo XIV's new Chow Chow puppy Max bounds through the Vatican Gardens in photos, but the Holy See insists he's not the pontiff's personal pet.",
+        "source_domain": "foxnews.com",
+        "outlet_name": "Fox News \u2014 World",
+        "published_utc": "2026-12-30T04:26:43+00:00",
         "stack": "World Affairs",
         "stack_tag": "WORLD",
-        "score": 38.2,
+        "score": 41.6,
+        "corroboration_count": 2,
+        "corroborating_outlets": [
+          "BBC \u2014 World",
+          "Fox News \u2014 World"
+        ]
+      },
+      {
+        "title": "Cuba backlash puts distance between US and European allies",
+        "link": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
+        "snippet": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
+        "source_domain": "bbc.co.uk",
+        "outlet_name": "BBC \u2014 World",
+        "published_utc": "2026-12-30T01:33:11+00:00",
+        "stack": "World Affairs",
+        "stack_tag": "WORLD",
+        "score": 41.4,
         "corroboration_count": 1,
         "corroborating_outlets": [
-          "Bangkok Post \u2014 Top Stories"
+          "BBC \u2014 World"
+        ]
+      },
+      {
+        "title": "Pope welcomes Chow Chow puppy Max to Vatican",
+        "link": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
+        "snippet": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.",
+        "source_domain": "bbc.co.uk",
+        "outlet_name": "BBC \u2014 World",
+        "published_utc": "2026-12-29T11:19:52+00:00",
+        "stack": "World Affairs",
+        "stack_tag": "WORLD",
+        "score": 40.4,
+        "corroboration_count": 2,
+        "corroborating_outlets": [
+          "BBC \u2014 World",
+          "Fox News \u2014 World"
         ]
       }
     ],
     "Geopolitics": [
       {
-        "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
-        "link": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
-        "snippet": "UN Humanitarian Chief raises concerns over casualties and thousands of people fleeing fighting near Ethiopia border.",
-        "source_domain": "bbc.co.uk",
-        "outlet_name": "BBC \u2014 World",
-        "published_utc": "2026-12-29T05:11:42+00:00",
-        "stack": "Geopolitics",
-        "stack_tag": "GEOPOLITICS",
-        "score": 46.5,
-        "corroboration_count": 1,
-        "corroborating_outlets": [
-          "BBC \u2014 World"
-        ]
-      },
-      {
-        "title": "Thai court suspends 25 senators in vote manipulation case",
-        "link": "https://www.channelnewsasia.com/asia/thai-court-suspends-senators-vote-manipulation-case-6740516",
-        "snippet": "",
+        "title": "Higher electricity and gas tariffs from January to March",
+        "link": "https://www.channelnewsasia.com/singapore/electricity-gas-tariff-q1-2027-jan-march-6742426",
+        "snippet": "Global fuel prices may continue to fluctuate in response to uncertain geopolitical developments in the Middle East, the Energy Market Authority said.",
         "source_domain": "channelnewsasia.com",
         "outlet_name": "CNA \u2014 Singapore",
-        "published_utc": "2026-12-29T01:58:03+00:00",
+        "published_utc": "2026-12-30T04:32:00+00:00",
         "stack": "Geopolitics",
         "stack_tag": "GEOPOLITICS",
-        "score": 38.2,
-        "corroboration_count": 2,
+        "score": 34.6,
+        "corroboration_count": 1,
         "corroborating_outlets": [
-          "Bangkok Post \u2014 Top Stories",
           "CNA \u2014 Singapore"
         ]
       },
       {
-        "title": "What Is the Guant\u00e1namo Bay Base in Cuba?",
-        "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-guantanamo-bay.html",
-        "snippet": "The naval station, the oldest American military installation abroad, has been at the center of several controversies in more than a century of operation.",
-        "source_domain": "nytimes.com",
-        "outlet_name": "The New York Times \u2014 World",
-        "published_utc": "2026-12-29T01:21:15+00:00",
-        "stack": "Geopolitics",
-        "stack_tag": "GEOPOLITICS",
-        "score": 31.9,
-        "corroboration_count": 1,
-        "corroborating_outlets": [
-          "The New York Times \u2014 World"
-        ]
-      },
-      {
-        "title": "Bombs and severed ties: What's next after US strikes on Cuba?",
-        "link": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss",
-        "snippet": "The BBC's Tom Bateman explains what happens next after the US hit a Cuban military base in the early hours of Monday morning.",
+        "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+        "link": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+        "snippet": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.",
         "source_domain": "bbc.co.uk",
         "outlet_name": "BBC \u2014 World",
-        "published_utc": "2026-12-29T01:01:47+00:00",
+        "published_utc": "2026-12-29T11:22:35+00:00",
         "stack": "Geopolitics",
         "stack_tag": "GEOPOLITICS",
-        "score": 31.8,
+        "score": 32.5,
         "corroboration_count": 1,
         "corroborating_outlets": [
           "BBC \u2014 World"
         ]
-      }
-    ],
-    "Healthcare & Biotech": [
-      {
-        "title": "Gleneagles, Mount Elizabeth and Parkway East hospital sites down after cyber breach discovered",
-        "link": "https://www.businesstimes.com.sg/singapore/gleneagles-mount-elizabeth-and-parkway-east-hospital-sites-down-after-cyber-breach-discovered",
-        "snippet": "The healthcare group has notified relevant authorities and potentially affected individuals",
-        "source_domain": "businesstimes.com.sg",
-        "outlet_name": "The Business Times \u2014 Singapore",
-        "published_utc": "2026-12-29T05:24:00+00:00",
-        "stack": "Healthcare & Biotech",
-        "stack_tag": "HEALTH",
-        "score": 49.6,
-        "corroboration_count": 2,
-        "corroborating_outlets": [
-          "The Business Times \u2014 Singapore",
-          "The Straits Times \u2014 Singapore"
-        ]
       },
       {
-        "title": "Gleneagles, Mount Elizabeth and Parkway East hospital websites down after cyberbreach discovered",
-        "link": "https://www.straitstimes.com/singapore/health/gleneagles-mount-elizabeth-and-parkway-east-hospital-sites-down-after-cyber-breach-discovered",
-        "snippet": "It is not clear yet when full services will be restored.",
-        "source_domain": "straitstimes.com",
-        "outlet_name": "The Straits Times \u2014 Singapore",
-        "published_utc": "2026-12-29T05:06:08+00:00",
-        "stack": "Healthcare & Biotech",
-        "stack_tag": "HEALTH",
-        "score": 48.5,
-        "corroboration_count": 2,
-        "corroborating_outlets": [
-          "The Business Times \u2014 Singapore",
-          "The Straits Times \u2014 Singapore"
-        ]
-      },
-      {
-        "title": "Woman Who Was Fatally Shot by Police in Oregon Was Unarmed, Officials Say",
-        "link": "https://www.nytimes.com/2026/12/28/us/politics/burns-oregon-police-shooting-timmerman.html",
-        "snippet": "The shooting of Katherine Timmerman in Burns, Ore., had been shrouded in mystery for much of the month.",
+        "title": "Judge Revokes Citizenship of Ex-Ambassador Convicted of Spying for Cuba",
+        "link": "https://www.nytimes.com/2026/12/29/us/politics/victor-manuel-rocha-cuban-spy-citizenship-revoked.html",
+        "snippet": "The former diplomat, Manuel Rocha, was sentenced to 15 years in prison after pleading guilty in 2024. The Justice Department filed a civil denaturalization action against him in May.",
         "source_domain": "nytimes.com",
         "outlet_name": "The New York Times \u2014 U.S.",
-        "published_utc": "2026-12-29T02:42:29+00:00",
-        "stack": "Healthcare & Biotech",
-        "stack_tag": "HEALTH",
-        "score": 42.5,
+        "published_utc": "2026-12-29T18:27:18+00:00",
+        "stack": "Geopolitics",
+        "stack_tag": "GEOPOLITICS",
+        "score": 29.4,
         "corroboration_count": 1,
         "corroborating_outlets": [
           "The New York Times \u2014 U.S."
         ]
       },
       {
-        "title": "France Woke Up to Nicolas Demorand for Years. Then He Revealed His Secret.",
-        "link": "https://www.nytimes.com/2026/12/28/world/europe/nicolas-demorand-bipolar-radio.html",
-        "snippet": "One of France\u2019s most popular radio anchors, Nicolas Demorand, became a mental health champion after revealing he had bipolar disorder.",
-        "source_domain": "nytimes.com",
-        "outlet_name": "The New York Times \u2014 World",
-        "published_utc": "2026-12-28T22:39:54+00:00",
+        "title": "How the Iran War Upended the World",
+        "link": "https://foreignpolicy.com/2026/12/29/iran-war-top-reads-us-israel-geopolitics-energy/",
+        "snippet": "Geopolitics looks very different today than it did at the start of 2026.",
+        "source_domain": "foreignpolicy.com",
+        "outlet_name": "Foreign Policy",
+        "published_utc": "2026-12-29T11:00:33+00:00",
+        "stack": "Geopolitics",
+        "stack_tag": "GEOPOLITICS",
+        "score": 27.3,
+        "corroboration_count": 1,
+        "corroborating_outlets": [
+          "Foreign Policy"
+        ]
+      }
+    ],
+    "Healthcare & Biotech": [
+      {
+        "title": "Roxy Square pushing incident: Man charged with assaulting senior citizen who patted girl\u2019s head",
+        "link": "https://www.straitstimes.com/singapore/courts-crime/roxy-square-pushing-incident-man-charged-with-assaulting-senior-citizen-who-patted-girls-head",
+        "snippet": "The 40-year-old is accused of pulling the 73-year-old\u2019s arm, causing him to fall on Aug 15.",
+        "source_domain": "straitstimes.com",
+        "outlet_name": "The Straits Times \u2014 Singapore",
+        "published_utc": "2026-12-30T02:33:14+00:00",
         "stack": "Healthcare & Biotech",
         "stack_tag": "HEALTH",
-        "score": 39.8,
+        "score": 43.8,
+        "corroboration_count": 2,
+        "corroborating_outlets": [
+          "CNA \u2014 Singapore",
+          "The Straits Times \u2014 Singapore"
+        ]
+      },
+      {
+        "title": "Roxy Square shoving incident: Man charged with hurting elderly man who patted girl's head",
+        "link": "https://www.channelnewsasia.com/singapore/roxy-square-man-charged-shoving-elderly-man-6741591",
+        "snippet": "The alleged victim, a 73-year-old man, ran a wonton noodle stall in Roxy Square mall.",
+        "source_domain": "channelnewsasia.com",
+        "outlet_name": "CNA \u2014 Singapore",
+        "published_utc": "2026-12-30T02:26:00+00:00",
+        "stack": "Healthcare & Biotech",
+        "stack_tag": "HEALTH",
+        "score": 38.7,
+        "corroboration_count": 2,
+        "corroborating_outlets": [
+          "CNA \u2014 Singapore",
+          "The Straits Times \u2014 Singapore"
+        ]
+      },
+      {
+        "title": "3 taken to hospital after multi-vehicle accident in Bedok",
+        "link": "https://www.straitstimes.com/singapore/3-taken-to-hospital-after-multi-vehicle-accident-in-bedok",
+        "snippet": "A 64-year-old driver, a 51-year-old driver and her nine-year-old passenger were taken conscious to hospital.",
+        "source_domain": "straitstimes.com",
+        "outlet_name": "The Straits Times \u2014 Singapore",
+        "published_utc": "2026-12-30T04:45:00+00:00",
+        "stack": "Healthcare & Biotech",
+        "stack_tag": "HEALTH",
+        "score": 34.7,
+        "corroboration_count": 1,
+        "corroborating_outlets": [
+          "The Straits Times \u2014 Singapore"
+        ]
+      },
+      {
+        "title": "He Was Injured in the Cuba Strike. He\u2019s Feeling Better Now",
+        "link": "https://www.nytimes.com/2026/12/29/world/americas/cuba-attack-injured-man.html",
+        "snippet": "The man, Armando Iznaga P\u00e9rez, is a security guard at the naval facility that was hit in Havana. He suffered an injury to his right leg and was hospitalized for a day.",
+        "source_domain": "nytimes.com",
+        "outlet_name": "The New York Times \u2014 World",
+        "published_utc": "2026-12-30T05:05:34+00:00",
+        "stack": "Healthcare & Biotech",
+        "stack_tag": "HEALTH",
+        "score": 33.8,
         "corroboration_count": 1,
         "corroborating_outlets": [
           "The New York Times \u2014 World"
@@ -390,122 +385,122 @@
     ],
     "Technology & AI": [
       {
-        "title": "Big Deals Dominated 2026. Can 2027 Repeat That Success?",
-        "link": "https://www.nytimes.com/2026/12/28/business/dealbook/year-in-deals.html",
-        "snippet": "Giant takeovers and I.P.O.s, largely tied to the artificial intelligence boom, helped drive the year in deal-making. But major challenges loom.",
-        "source_domain": "nytimes.com",
-        "outlet_name": "The New York Times \u2014 Business",
-        "published_utc": "2026-12-28T12:13:51+00:00",
-        "stack": "Technology & AI",
-        "stack_tag": "TECH",
-        "score": 39.5,
-        "corroboration_count": 1,
-        "corroborating_outlets": [
-          "The New York Times \u2014 Business"
-        ]
-      },
-      {
-        "title": "CTC Travel warns of WhatsApp messages containing potentially malicious files",
-        "link": "https://www.straitstimes.com/singapore/ctc-travel-warns-of-whatsapp-messages-containing-potentially-malicious-files",
-        "snippet": "CTC Travel has been hit previously by scammers pretending to represent the company.",
-        "source_domain": "straitstimes.com",
-        "outlet_name": "The Straits Times \u2014 Singapore",
-        "published_utc": "2026-12-29T04:10:00+00:00",
-        "stack": "Technology & AI",
-        "stack_tag": "TECH",
-        "score": 37.1,
-        "corroboration_count": 1,
-        "corroborating_outlets": [
-          "The Straits Times \u2014 Singapore"
-        ]
-      },
-      {
-        "title": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
-        "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-        "snippet": "The National Security Agency warned that AI\u2019s ability to improve itself could overwhelm current security defenses.",
-        "source_domain": "marketwatch.com",
-        "outlet_name": "MarketWatch \u2014 Top Stories",
-        "published_utc": "2026-12-29T04:25:00+00:00",
-        "stack": "Technology & AI",
-        "stack_tag": "TECH",
-        "score": 34.2,
-        "corroboration_count": 1,
-        "corroborating_outlets": [
-          "MarketWatch \u2014 Top Stories"
-        ]
-      },
-      {
-        "title": "AI\u2019s gift to workers in 2027 could be more security holes to patch",
-        "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-        "snippet": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+        "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+        "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+        "snippet": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
         "source_domain": "techcrunch.com",
         "outlet_name": "TechCrunch",
-        "published_utc": "2026-12-28T22:30:28+00:00",
+        "published_utc": "2026-12-30T00:02:26+00:00",
         "stack": "Technology & AI",
         "stack_tag": "TECH",
-        "score": 32.7,
+        "score": 33.7,
         "corroboration_count": 1,
         "corroborating_outlets": [
           "TechCrunch"
+        ]
+      },
+      {
+        "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+        "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+        "snippet": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+        "source_domain": "techcrunch.com",
+        "outlet_name": "TechCrunch",
+        "published_utc": "2026-12-29T23:23:56+00:00",
+        "stack": "Technology & AI",
+        "stack_tag": "TECH",
+        "score": 32.5,
+        "corroboration_count": 1,
+        "corroborating_outlets": [
+          "TechCrunch"
+        ]
+      },
+      {
+        "title": "Politics overrules personal experience: partisanship and antidepressants",
+        "link": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
+        "snippet": "Reading people info on RFK Jr.'s statements makes an existing polarization worse.",
+        "source_domain": "arstechnica.com",
+        "outlet_name": "Ars Technica",
+        "published_utc": "2026-12-29T20:41:40+00:00",
+        "stack": "Technology & AI",
+        "stack_tag": "TECH",
+        "score": 32.3,
+        "corroboration_count": 1,
+        "corroborating_outlets": [
+          "Ars Technica"
+        ]
+      },
+      {
+        "title": "Chinese chip designers CVA Innovation, XTX Technology surge in Hong Kong debuts",
+        "link": "https://www.channelnewsasia.com/business/chinese-chip-designers-cva-innovation-xtx-technology-surge-in-hong-kong-debuts-6742276",
+        "snippet": "",
+        "source_domain": "channelnewsasia.com",
+        "outlet_name": "CNA \u2014 Singapore",
+        "published_utc": "2026-12-30T02:07:00+00:00",
+        "stack": "Technology & AI",
+        "stack_tag": "TECH",
+        "score": 30.6,
+        "corroboration_count": 1,
+        "corroborating_outlets": [
+          "CNA \u2014 Singapore"
         ]
       }
     ],
     "Business & Finance": [
       {
-        "title": "Kansas City\u2019s Taylor Swift Era Has Been Good for Business",
-        "link": "https://www.nytimes.com/2026/12/28/business/media/taylor-swift-kansas-city.html",
-        "snippet": "The pop princess pledged her loyalty to Travis Kelce\u2019s team and vibes. Their love story has created a mini industry for boutiques, hair salons and even a look-alike.",
+        "title": "HBO\u2019s \u2018Harry Potter\u2019 Is a Huge Hit. The J.K. Rowling Boycott Is Not.",
+        "link": "https://www.nytimes.com/2026/12/29/business/media/hbo-harry-potter-jk-rowling.html",
+        "snippet": "The series premiere drew 46.8 million viewers in three days, underscoring the boy wizard\u2019s enduring appeal amid a debate over Ms. Rowling\u2019s views on transgender rights.",
         "source_domain": "nytimes.com",
         "outlet_name": "The New York Times \u2014 Business",
-        "published_utc": "2026-12-29T01:09:43+00:00",
+        "published_utc": "2026-12-30T00:21:26+00:00",
         "stack": "Business & Finance",
         "stack_tag": "FINANCE",
-        "score": 40.8,
+        "score": 41.9,
         "corroboration_count": 1,
         "corroborating_outlets": [
           "The New York Times \u2014 Business"
         ]
       },
       {
-        "title": "We fear our 401(k) will run out \u2014 so why do we treat our paychecks as infinite?",
-        "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-        "snippet": "\u201cIt\u2019s far easier to live off a pile of money than to wonder if you will even earn that pile.\u201d",
-        "source_domain": "marketwatch.com",
-        "outlet_name": "MarketWatch \u2014 Top Stories",
-        "published_utc": "2026-12-29T05:30:00+00:00",
+        "title": "How We\u2019ll Eat in 2027: Liquid Meals, Smaller Portions, Smiling Waiters",
+        "link": "https://www.nytimes.com/2026/12/29/dining/how-well-eat-in-2027-liquid-meals-smaller-portions-smiling-waiters.html",
+        "snippet": "The food forecast calls for a year of sharper flavors on the plate and a softer, more human touch at restaurants.",
+        "source_domain": "nytimes.com",
+        "outlet_name": "The New York Times \u2014 Business",
+        "published_utc": "2026-12-30T03:20:30+00:00",
         "stack": "Business & Finance",
         "stack_tag": "FINANCE",
-        "score": 35.6,
+        "score": 40.1,
+        "corroboration_count": 1,
+        "corroborating_outlets": [
+          "The New York Times \u2014 Business"
+        ]
+      },
+      {
+        "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
+        "link": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
+        "snippet": "\u201cBoth of my brothers have struggled with mental illness throughout their lives.\u201d",
+        "source_domain": "marketwatch.com",
+        "outlet_name": "MarketWatch \u2014 Top Stories",
+        "published_utc": "2026-12-30T01:45:00+00:00",
+        "stack": "Business & Finance",
+        "stack_tag": "FINANCE",
+        "score": 34.5,
         "corroboration_count": 1,
         "corroborating_outlets": [
           "MarketWatch \u2014 Top Stories"
         ]
       },
       {
-        "title": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
-        "link": "https://www.bbc.co.uk/news/articles/c81dvdnxgwelo?at_medium=RSS&at_campaign=rss",
-        "snippet": "David Worcester was determined to save the injured dog after witnessing the Malamute's devotion to its dead owner.",
-        "source_domain": "bbc.co.uk",
-        "outlet_name": "BBC \u2014 World",
-        "published_utc": "2026-12-28T19:00:14+00:00",
-        "stack": "Business & Finance",
-        "stack_tag": "FINANCE",
-        "score": 35.3,
-        "corroboration_count": 1,
-        "corroborating_outlets": [
-          "BBC \u2014 World"
-        ]
-      },
-      {
-        "title": "The year\u2019s most popular Moneyist letter came from a Walmart worker in his 70s",
-        "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-        "snippet": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+        "title": "Dow and S&P 500 see their first \u2018death crosses\u2019 since April 2025",
+        "link": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
+        "snippet": "The \u2018death cross\u2019 is more often than not a lagging indicator. But it is still worth watching, analysts say.",
         "source_domain": "marketwatch.com",
         "outlet_name": "MarketWatch \u2014 Top Stories",
-        "published_utc": "2026-12-29T01:30:00+00:00",
+        "published_utc": "2026-12-30T01:33:00+00:00",
         "stack": "Business & Finance",
         "stack_tag": "FINANCE",
-        "score": 32.0,
+        "score": 33.4,
         "corroboration_count": 1,
         "corroborating_outlets": [
           "MarketWatch \u2014 Top Stories"
